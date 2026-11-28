@@ -31,18 +31,18 @@ const tiles = [
 ] as const;
 const shots = ([...D.shots, ...D.serve_return] as Shot[]).sort((a, b) => b.drills - a.drills);
 const maxShot = Math.max(...shots.map((s) => s.drills));
-// When tab (1.047, vault rule under-the-hood-counting-rule › When tab): one bar per phase, split by shot. The vault's
-// moment values stay; the page shows the names players use.
+// When tab (vault rule under-the-hood-counting-rule › When tab): six phase tiles, then three places with one bar per row.
+// The vault's moment values stay; the page shows the names players use.
 const phaseName: Record<string, string> = { "Third ball": "Third shot", "Fourth ball": "Fourth shot", "At the kitchen": "At the kitchen line" };
 const W = D.when;
 const phases = W.phases;
-const inPhase = phases.reduce((n, p) => n + p.drills, 0);
-const maxPhase = Math.max(...phases.map((p) => p.drills));
-// A part is labelled inside the bar where its name fits at the narrowest width of the layout: tablet from 700 px (bar about
-// 410 px), wide from 1024 px (bar about 700 px); 8.2 px per character of the 14 px label plus padding. The phone lists every part
-// below the bar; tablet and wide list only the parts without a label, after a "+".
-const BAR_PX = { t: 410, d: 700 };
-const fits = (n: number, name: string, px: number) => (n / maxPhase) * px >= `${name} ${n}`.length * 8.2 + 14;
+const places = W.places;
+const atPlace = places.reduce((n, p) => n + p.drills, 0);
+const rows = places.flatMap((p) => p.rows);
+const maxRow = Math.max(...rows.map((r) => r.drills));
+type Part = (typeof rows)[number]["parts"][number];
+const ofKind = (parts: Part[], kind: string) => parts.filter((x) => x.kind === kind).reduce((n, x) => n + x.drills, 0);
+const footwork = rows.reduce((n, r) => n + ofKind(r.parts, "footwork"), 0);
 type Game = (typeof D.games)[number];
 const filters: [string, string, (g: Game) => boolean][] = [
   ["all", "All", () => true],
@@ -106,28 +106,27 @@ const startTag = (g: Game) => (/\bserve\b/.test(g.start) ? "serve" : /\b(feed|fe
         <p class="note">+ {num(W.between_points_plays, "plan")} for between points and before the match.</p>
       </div>
       <div class="card">
-        <h2>Which shot, when</h2>
-        <p class="lead">Where in the point each drill trains. Each drill counts once: under its main shot, in the phase where that shot is hit. Footwork &amp; positioning drills train no single shot.</p>
-        <ul class="ph">
-          {phases.map((p) => {
-            const parts = p.parts.map((x) => ({ ...x, t: fits(x.drills, x.name, BAR_PX.t), d: fits(x.drills, x.name, BAR_PX.d) }));
-            const list = (xs: typeof parts, plus: boolean) => xs.length > 0 && <>{plus && "+ "}{xs.map((x, i) => <>{i > 0 && <span class="sep" aria-hidden="true">·</span>}<span><b>{x.name}</b> {x.drills}</span></>)}</>;
-            return (
-              <li data-phase={p.name}>
-                <span class="nm">{phaseName[p.name] ?? p.name}<small class="tst">{p.tested} tested on court</small></span>
-                <span class="ct">{p.drills}</span>
-                <div class="track" aria-hidden="true">
-                  {parts.map((x) => <div class={`seg ${x.kind === "footwork" ? "f" : "s"}`} style={`width:${(x.drills / maxPhase) * 100}%`} title={`${x.name} ${x.drills}`}>{x.d && <span class={x.t ? "lab t" : "lab"}>{x.name} {x.drills}</span>}</div>)}
-                </div>
-                <div class="list m">{list(parts, false)}</div>
-                {parts.some((x) => !x.t) && <div class="list t">{list(parts.filter((x) => !x.t), true)}</div>}
-                {parts.some((x) => !x.d) && <div class="list d">{list(parts.filter((x) => !x.d), true)}</div>}
-              </li>
-            );
-          })}
-        </ul>
-        <p class="sum" data-when-sum>{D.totals.drills} drills: {inPhase} in a phase. {W.whole_point_drills} more play full points, see <a href="#games">Games</a>.</p>
-        <div class="key"><span><i class="ks"></i>Drills for one shot</span><span><i class="kf"></i>Footwork &amp; positioning</span></div>
+        <h2>Which shot, where</h2>
+        <p class="lead">Drills by phase of the point, in three places. Each drill counts once, in the phase where its main shot is hit. Footwork &amp; positioning drills train no single shot.</p>
+        {places.map((p) => (
+          <div class="place">
+            <div class="phead"><h3 data-place>{p.name}</h3><span>{num(p.drills, "drill")} · {p.tested} tested on court</span></div>
+            <ul class="rows">
+              {p.rows.map((r) => (
+                <li data-row={r.name}>
+                  <span class="rn">{r.name}</span>
+                  <span class="rc">{r.drills}</span>
+                  <div class="rt" aria-hidden="true">
+                    {["shot", "footwork"].filter((k) => ofKind(r.parts, k) > 0).map((k) => <i class:list={[k === "footwork" ? "f" : "s", { full: ofKind(r.parts, k) === maxRow }]} style={`width:${(ofKind(r.parts, k) / maxRow) * 100}%`}></i>)}
+                  </div>
+                  {r.detail && <span class="rd">{r.parts.map((x) => `${x.name} ${x.drills}`).join(" · ")}</span>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+        <p class="sum" data-when-sum>{D.totals.drills} drills: {atPlace} at a place. {W.whole_point_drills} more play full points, see <a href="#games">Games</a>.</p>
+        <div class="key"><span><i class="ks"></i>Drills for one shot</span><span><i class="kf"></i>Footwork &amp; positioning: {num(footwork, "drill")} in all</span></div>
       </div>
     </section>
 
@@ -251,37 +250,32 @@ const startTag = (g: Game) => (/\bserve\b/.test(g.start) ? "serve" : /\b(feed|fe
   .mo span { font: 600 14px/1.2 var(--font-head); }
   .mo small { font-size: 14px; color: var(--color-ink-soft); }
   .note { font-size: 14px; color: var(--color-ink-soft); }
-  /* When tab bars (1.047): one bar per phase, parts side by side. Shots in go, Footwork & positioning in stage-3 (its second
-     use after the stage blocks), 2 px ink between parts; ink on go 10.5:1, on stage-3 11.8:1. Phone: name and count above a
-     full-width bar, every part listed below. From tablet: name · bar · count in one row, unlabelled parts after a "+". */
-  .ph { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
-  .ph li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; align-items: baseline; border-bottom: 1px solid color-mix(in oklab, var(--color-ink) 20%, transparent); padding-bottom: 12px; }
-  .ph li:last-child { border-bottom: 0; padding-bottom: 0; }
-  .ph .nm { white-space: normal; }
-  .ph .tst { display: block; font: 400 13px/1.3 var(--font-sans); color: var(--color-ink-soft); margin-top: 2px; }
-  .track { grid-column: 1 / -1; height: 28px; border: 2px solid var(--color-ink); background: var(--color-card); display: flex; overflow: hidden; }
-  .seg { flex: none; height: 100%; display: flex; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; font: 600 14px/1 var(--font-head); color: var(--color-ink); }
-  .seg + .seg { border-left: 2px solid var(--color-ink); }
-  .seg.s, .key .ks { background: var(--color-go); } .seg.f, .key .kf { background: var(--color-stage-3); }
-  .lab { display: none; }
-  .list { grid-column: 1 / -1; font-size: 14px; line-height: 1.45; }
-  .list b { font-family: var(--font-head); font-weight: 600; }
-  .list .sep { color: var(--color-ink-soft); margin: 0 4px; }
-  .list.t, .list.d { display: none; }
+  /* When tab, places: one row per category, all bars on one scale. Shots in go, Footwork & positioning in stage-3 (its
+     second use after the stage blocks), 2 px ink after each part; ink on go 10.5:1, on stage-3 11.8:1. Phone: name and
+     count above a full-width bar. From tablet: name · bar · count in one row. The line under a bar lists its shots. */
+  .place { display: grid; gap: 4px; margin-top: 6px; }
+  .phead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; border-bottom: 2px solid var(--color-ink); padding-bottom: 4px; }
+  .ov .phead h3 { font-size: 21px; }
+  .phead span { font-size: 14px; color: var(--color-ink-soft); }
+  .rows { list-style: none; margin: 0; padding: 0; }
+  .rows li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; align-items: baseline; border-bottom: 1px solid color-mix(in oklab, var(--color-ink) 20%, transparent); padding-block: 10px; }
+  .rows li:last-child { border-bottom: 0; }
+  .rn { font: 600 15px/1.2 var(--font-head); }
+  .rc { font: 700 15px/1 var(--font-head); font-variant-numeric: tabular-nums; min-width: 2ch; text-align: right; }
+  .rt { grid-column: 1 / -1; grid-row: 2; display: flex; height: 28px; border: 2px solid var(--color-ink); background: var(--color-card); overflow: hidden; }
+  .rt i { flex: 0 1 auto; border-right: 2px solid var(--color-ink); }
+  .rt i.full { border-right: 0; } /* the longest bar ends at the frame */
+  .rt i.s, .key .ks { background: var(--color-go); } .rt i.f, .key .kf { background: var(--color-stage-3); }
+  .rd { grid-column: 1 / -1; font-size: 14px; line-height: 1.45; color: var(--color-ink-soft); }
   .sum { font: 600 15px/1.4 var(--font-head); }
   .sum a { color: var(--color-ink); text-decoration: underline; text-underline-offset: 4px; display: inline-block; min-height: 44px; line-height: 44px; }
   .key { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; color: var(--color-ink-soft); align-items: center; }
   .key span { display: inline-flex; gap: 6px; align-items: center; }
   .key i { width: 16px; height: 16px; border: 2px solid var(--color-ink); display: inline-block; }
   @media (min-width: 700px) {
-    .ph li { grid-template-columns: 150px minmax(0, 1fr) 44px; align-items: center; }
-    .ph .nm { grid-row: 1; grid-column: 1; } .track { grid-row: 1; grid-column: 2; } .ph .ct { grid-row: 1; grid-column: 3; }
-    .list { grid-column: 2; } .list.m { display: none; } .list.t { display: block; }
-    .lab.t { display: inline; } .ph .tst { font-size: 14px; }
-  }
-  @media (min-width: 1024px) {
-    .track { height: 32px; }
-    .list.t { display: none; } .list.d { display: block; } .lab { display: inline; }
+    .rows li { grid-template-columns: 190px minmax(0, 1fr) 44px; align-items: center; }
+    .rt { grid-column: 2; grid-row: 1; } .rn { grid-column: 1; grid-row: 1; } .rc { grid-column: 3; grid-row: 1; }
+    .rd { grid-column: 2; }
   }
   .combos { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
   .combo { background: var(--color-card); border: 2px solid var(--color-ink); padding: 14px; display: grid; gap: 10px; align-content: start; min-width: 0; }
@@ -317,10 +311,12 @@ const startTag = (g: Game) => (/\bserve\b/.test(g.start) ? "serve" : /\b(feed|fe
      16 px for every running-text role; only the uppercase labels and the "tested" mark stay at 14 px (critique 2026-11-07). */
   /* Narrow phones (360 px): "Transition" is wider than a third of the card. */
   @media (max-width: 380px) { .moments { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  /* Narrow tablets: six tiles leave less room than "Transition" needs at 16 px. */
+  @media (min-width: 700px) and (max-width: 819px) { .moments { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   @media (min-width: 700px) {
     .ov { font-size: 18px; }
     .small, .sub, .chip, .chip em, .drill, .tag, .seq li, .combo .foot, .glegend, .tile span, .tile small, .mo span, .mo small,
-    .chipbtn, .inses, .lead, .nm, .ct, .note, .list, .key, .sum { font-size: 16px; }
+    .chipbtn, .inses, .lead, .nm, .ct, .note, .key, .sum, .phead span, .rn, .rc, .rd { font-size: 16px; }
     .game h3 { font-size: 17px; }
   }
   @media (prefers-reduced-motion: no-preference) { .bar i { transition: width .4s ease; } }

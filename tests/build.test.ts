@@ -297,11 +297,16 @@ describe("built site", () => {
     expect(page.match(/<article class="combo/g)).toHaveLength(D.combos.length);
     for (const id of ["shots", "when", "combos", "games"]) expect(page).toMatch(new RegExp(`<section[^>]*id="${id}"`));
     expect(page).not.toMatch(/id="(shots|when|combos|games)"[^>]*hidden/); // all panels visible without JavaScript
-    // When tab (1.047): six phase bars with the players' names, the sum line adds up to the totals and links to Games, no matrix
-    expect(page.match(/<li data-phase=/g)).toHaveLength(6);
+    // When tab: six phase tiles (1.047), then three places with their rows; the sum line adds up and links to Games, no matrix
     for (const n of ["Third shot", "Fourth shot", "At the kitchen line"]) expect(page).toContain(`>${n}<`);
-    const inPhase = D.when.phases.reduce((n: number, p: { drills: number }) => n + p.drills, 0);
-    expect(page).toMatch(new RegExp(`data-when-sum[^>]*>${D.totals.drills} drills: ${inPhase} in a phase\\. ${D.when.whole_point_drills} more play full points, see <a href="#games"[^>]*>Games</a>\\.`));
+    expect(page).toMatch(/<h2[^>]*>Which shot, where<\/h2>/);
+    expect([...page.matchAll(/<h3[^>]*data-place[^>]*>([^<]+)<\/h3>/g)].map((m) => m[1])).toEqual(["Baseline", "Transition", "Kitchen line"]);
+    type Place = { drills: number; rows: { name: string }[] };
+    const places = D.when.places as Place[];
+    expect(page.match(/<li[^>]*data-row=/g)).toHaveLength(places.reduce((n, p) => n + p.rows.length, 0));
+    expect(text(page)).toContain("Drop 10 · Drive 7 · Drip 2 · Reset 1 · Footwork &amp; positioning 1");
+    const atPlace = places.reduce((n, p) => n + p.drills, 0);
+    expect(page).toMatch(new RegExp(`data-when-sum[^>]*>${D.totals.drills} drills: ${atPlace} at a place\\. ${D.when.whole_point_drills} more play full points, see <a href="#games"[^>]*>Games</a>\\.`));
     expect(page).toContain(`+ ${D.when.between_points_plays} plans for between points and before the match.`);
     expect(page).not.toContain('class="mx"');
     // 1.049: an opened shot shows variants, examples and sessions, no "N cues · M plans" line

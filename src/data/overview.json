@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-14",
+ "as_of": "2026-11-28",
  "totals": {
   "drills": 120,
   "tested": 11,
@@ -1329,81 +1329,110 @@
     "name": "Serve",
     "drills": 5,
     "tested": 1,
-    "plays": 4,
-    "parts": [
-     {
-      "name": "Serve",
-      "drills": 4,
-      "kind": "shot"
-     },
-     {
-      "name": "Footwork & positioning",
-      "drills": 1,
-      "kind": "footwork"
-     }
-    ]
+    "plays": 4
    },
    {
     "name": "Return",
     "drills": 7,
     "tested": 1,
-    "plays": 6,
-    "parts": [
-     {
-      "name": "Return",
-      "drills": 6,
-      "kind": "shot"
-     },
-     {
-      "name": "Footwork & positioning",
-      "drills": 1,
-      "kind": "footwork"
-     }
-    ]
+    "plays": 6
    },
    {
     "name": "Third ball",
     "drills": 21,
     "tested": 1,
-    "plays": 2,
-    "parts": [
-     {
-      "name": "Drop",
-      "drills": 10,
-      "kind": "shot"
-     },
-     {
-      "name": "Drive",
-      "drills": 7,
-      "kind": "shot"
-     },
-     {
-      "name": "Drip",
-      "drills": 2,
-      "kind": "shot"
-     },
-     {
-      "name": "Reset",
-      "drills": 1,
-      "kind": "shot"
-     },
-     {
-      "name": "Footwork & positioning",
-      "drills": 1,
-      "kind": "footwork"
-     }
-    ]
+    "plays": 2
    },
    {
     "name": "Fourth ball",
     "drills": 5,
     "tested": 2,
-    "plays": 0,
-    "parts": [
+    "plays": 0
+   },
+   {
+    "name": "Transition",
+    "drills": 20,
+    "tested": 2,
+    "plays": 3
+   },
+   {
+    "name": "At the kitchen",
+    "drills": 58,
+    "tested": 3,
+    "plays": 16
+   }
+  ],
+  "places": [
+   {
+    "name": "Baseline",
+    "drills": 33,
+    "tested": 3,
+    "rows": [
      {
-      "name": "Volley",
+      "name": "Serve",
       "drills": 5,
-      "kind": "shot"
+      "detail": true,
+      "parts": [
+       {
+        "name": "Serve",
+        "drills": 4,
+        "kind": "shot"
+       },
+       {
+        "name": "Footwork & positioning",
+        "drills": 1,
+        "kind": "footwork"
+       }
+      ]
+     },
+     {
+      "name": "Return",
+      "drills": 7,
+      "detail": true,
+      "parts": [
+       {
+        "name": "Return",
+        "drills": 6,
+        "kind": "shot"
+       },
+       {
+        "name": "Footwork & positioning",
+        "drills": 1,
+        "kind": "footwork"
+       }
+      ]
+     },
+     {
+      "name": "Third shot",
+      "drills": 21,
+      "detail": true,
+      "parts": [
+       {
+        "name": "Drop",
+        "drills": 10,
+        "kind": "shot"
+       },
+       {
+        "name": "Drive",
+        "drills": 7,
+        "kind": "shot"
+       },
+       {
+        "name": "Drip",
+        "drills": 2,
+        "kind": "shot"
+       },
+       {
+        "name": "Reset",
+        "drills": 1,
+        "kind": "shot"
+       },
+       {
+        "name": "Footwork & positioning",
+        "drills": 1,
+        "kind": "footwork"
+       }
+      ]
      }
     ]
    },
@@ -1411,85 +1440,151 @@
     "name": "Transition",
     "drills": 20,
     "tested": 2,
-    "plays": 3,
-    "parts": [
+    "rows": [
      {
       "name": "Reset",
       "drills": 8,
-      "kind": "shot"
+      "detail": false,
+      "parts": [
+       {
+        "name": "Reset",
+        "drills": 8,
+        "kind": "shot"
+       }
+      ]
      },
      {
       "name": "Volley",
       "drills": 5,
-      "kind": "shot"
+      "detail": false,
+      "parts": [
+       {
+        "name": "Volley",
+        "drills": 5,
+        "kind": "shot"
+       }
+      ]
      },
      {
       "name": "Footwork & positioning",
       "drills": 7,
-      "kind": "footwork"
+      "detail": false,
+      "parts": [
+       {
+        "name": "Footwork & positioning",
+        "drills": 7,
+        "kind": "footwork"
+       }
+      ]
      }
     ]
    },
    {
-    "name": "At the kitchen",
-    "drills": 58,
-    "tested": 3,
-    "plays": 16,
-    "parts": [
+    "name": "Kitchen line",
+    "drills": 63,
+    "tested": 5,
+    "rows": [
      {
-      "name": "Dink",
-      "drills": 24,
-      "kind": "shot"
-     },
-     {
-      "name": "Volley",
-      "drills": 12,
-      "kind": "shot"
-     },
-     {
-      "name": "Speed-up",
+      "name": "Fourth shot",
       "drills": 5,
-      "kind": "shot"
+      "detail": true,
+      "parts": [
+       {
+        "name": "Volley",
+        "drills": 5,
+        "kind": "shot"
+       }
+      ]
      },
      {
-      "name": "Lob",
-      "drills": 3,
-      "kind": "shot"
+      "name": "Dinking",
+      "drills": 24,
+      "detail": false,
+      "parts": [
+       {
+        "name": "Dink",
+        "drills": 24,
+        "kind": "shot"
+       }
+      ]
      },
      {
-      "name": "Erne",
-      "drills": 2,
-      "kind": "shot"
+      "name": "Hands & volleys",
+      "drills": 12,
+      "detail": false,
+      "parts": [
+       {
+        "name": "Volley",
+        "drills": 12,
+        "kind": "shot"
+       }
+      ]
      },
      {
-      "name": "Reset",
-      "drills": 1,
-      "kind": "shot"
+      "name": "Speed-ups",
+      "drills": 5,
+      "detail": false,
+      "parts": [
+       {
+        "name": "Speed-up",
+        "drills": 5,
+        "kind": "shot"
+       }
+      ]
      },
      {
-      "name": "Overhead",
-      "drills": 1,
-      "kind": "shot"
-     },
-     {
-      "name": "ATP",
-      "drills": 1,
-      "kind": "shot"
-     },
-     {
-      "name": "Switcheroo",
-      "drills": 1,
-      "kind": "shot"
-     },
-     {
-      "name": "Tweener",
-      "drills": 1,
-      "kind": "shot"
+      "name": "Lob & special",
+      "drills": 10,
+      "detail": true,
+      "parts": [
+       {
+        "name": "Lob",
+        "drills": 3,
+        "kind": "shot"
+       },
+       {
+        "name": "Erne",
+        "drills": 2,
+        "kind": "shot"
+       },
+       {
+        "name": "Reset",
+        "drills": 1,
+        "kind": "shot"
+       },
+       {
+        "name": "Overhead",
+        "drills": 1,
+        "kind": "shot"
+       },
+       {
+        "name": "ATP",
+        "drills": 1,
+        "kind": "shot"
+       },
+       {
+        "name": "Switcheroo",
+        "drills": 1,
+        "kind": "shot"
+       },
+       {
+        "name": "Tweener",
+        "drills": 1,
+        "kind": "shot"
+       }
+      ]
      },
      {
       "name": "Footwork & positioning",
       "drills": 7,
-      "kind": "footwork"
+      "detail": false,
+      "parts": [
+       {
+        "name": "Footwork & positioning",
+        "drills": 7,
+        "kind": "footwork"
+       }
+      ]
      }
     ]
    }
