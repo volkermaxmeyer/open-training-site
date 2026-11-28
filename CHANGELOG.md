@@ -2,6 +2,7 @@
 
 One line per site version, newest first. The version goes up by 0.001 with every push to main (see README, "Version").
 
+- 1.057 · 2026-11-28 · Under the hood: 121 drills (drill 124)
 - 1.056 · 2026-11-28 · Under the hood, When tab: "Which shot, where" shows Baseline, Transition and Kitchen line with one row per category, instead of one bar per phase; the phase tiles wrap on narrow tablets.
 - 1.055 · 2026-11-28 · Taken offline: 102, 105.
 - 1.054 · 2026-11-28 · Drill pages 102 and 105 paused (source video members-only); temporary redirects to their shot pages

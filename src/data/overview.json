@@ -1,7 +1,7 @@
 {
  "as_of": "2026-11-28",
  "totals": {
-  "drills": 120,
+  "drills": 121,
   "tested": 11,
   "tactical_cues": 101,
   "mental_cues": 22,
@@ -77,7 +77,7 @@
   },
   {
    "name": "Volley",
-   "drills": 22,
+   "drills": 23,
    "cues": 20,
    "plays": 3,
    "examples": [
@@ -1357,7 +1357,7 @@
    },
    {
     "name": "At the kitchen",
-    "drills": 58,
+    "drills": 59,
     "tested": 3,
     "plays": 16
    }
@@ -1481,7 +1481,7 @@
    },
    {
     "name": "Kitchen line",
-    "drills": 63,
+    "drills": 64,
     "tested": 5,
     "rows": [
      {
@@ -1510,12 +1510,12 @@
      },
      {
       "name": "Hands & volleys",
-      "drills": 12,
+      "drills": 13,
       "detail": false,
       "parts": [
        {
         "name": "Volley",
-        "drills": 12,
+        "drills": 13,
         "kind": "shot"
        }
       ]
