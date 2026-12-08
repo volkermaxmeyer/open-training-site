@@ -16,7 +16,8 @@
   "tooHard": "A feeds slow single balls to B's backhand, some at the body, some wide. B volleys each one back, two hands or one, and A starts the next ball. No rally.",
   "goodLooksLike": "The switch to one hand comes early, and both kinds of volley stay low over the net.",
   "goals": [
-    "win-fast-balls"
+    "handle-speed-ups",
+    "win-the-hands-battle"
   ],
   "drill": {
     "id": "53",

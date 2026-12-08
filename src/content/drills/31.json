@@ -17,7 +17,8 @@
   "tooHard": "Before the rally, A calls where the speed-up will go: \"line\", \"body\" or \"cross\". Drop the call once B is ready.",
   "goodLooksLike": "B's paddle is already up and in front when the speed-up comes, and B's answer stays low over the net.",
   "goals": [
-    "win-fast-balls"
+    "handle-speed-ups",
+    "win-the-hands-battle"
   ],
   "drill": {
     "id": "31",

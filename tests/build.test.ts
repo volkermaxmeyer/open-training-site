@@ -177,6 +177,11 @@ describe("built site", () => {
     expect(index).toContain("What do you want to improve?");
     const goals = [...index.matchAll(/data-goal="([^"]+)"/g)].map((m) => m[1]);
     expect(goals).toEqual(["fixture-goal", "other-goal"]);
+    // one divider per phase of the rally, each before its goals (2026-12-08)
+    const phases = [...index.matchAll(/<h2[^>]*data-phase[^>]*>([\s\S]*?)<\/h2>/g)];
+    expect(phases.map((m) => text(m[1]))).toEqual(["From the baseline", "At the kitchen line"]);
+    expect(phases[1].index).toBeGreaterThan(index.indexOf('data-goal="fixture-goal"'));
+    expect(phases[1].index).toBeLessThan(index.indexOf('data-goal="other-goal"'));
     expect(index).toContain("Hit soft balls");
     expect(index).toContain("Lob better");
   });
@@ -398,7 +403,7 @@ describe("built site", () => {
     expect(cls(page, "div data-closing")).toEqual(expect.arrayContaining(["lg:grid", "lg:grid-cols-3"]));
     expect(cls(html("s/steady-lobs/index.html"), "div data-closing")).toEqual(expect.arrayContaining(["lg:grid", "lg:grid-cols-2"]));
     // Start page grid; every page shares the lg frame, text pages keep a 600 px measure.
-    expect(html("index.html")).toMatch(/<ul class="[^"]*tablet:grid tablet:grid-cols-2[^"]*lg:grid-cols-3/);
+    expect(html("index.html")).toMatch(/<ul class="[^"]*tablet:grid tablet:grid-cols-2[^"]*xl:grid-cols-4/);
     for (const f of ["index.html", "s/warm-hands/index.html", "about/index.html", "imprint/index.html"]) {
       expect(html(f)).toMatch(/class="[^"]*max-w-\[430px\][^"]*tablet:max-w-\[720px\] lg:max-w-\[1120px\] lg:px-8/);
     }

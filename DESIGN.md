@@ -95,7 +95,9 @@ Deviations from Y2K, each for the 7:1 rule or a site constraint:
 - **Start page:** the goal question as the display heading, then one card-style button per goal: the goal label large, a
   chevron on the right, and chips under the label: the minimum ("2+ players" or "Wall") and one warn chip per drill that
   needs more ("Drill 3 needs 4 players", since 1.040). No duration chip: every session is 30 min. All cards share one height (room for a
-  two-line label and one chip row), content centred, so the list reads as an even grid. No site-name header on any page: the start page is the question, and every
+  two-line label and one chip row), content centred, so the list reads as an even grid. Since 2026-12-08 the goals follow the course of a rally
+  under three dividers (label 16 px, then a 2 px ink rule): From the baseline · At the kitchen line · The whole game (`phase`
+  of the goal in the vault). No site-name header on any page: the start page is the question, and every
   other page starts with breadcrumbs.
 
 ## Don't
@@ -129,7 +131,7 @@ Deviations from Y2K, each for the 7:1 rule or a site constraint:
   Picked from a switchable preview (start page "B", session "B", closing "2"). Below 700 px nothing changes: the
   phone on court is measured element by element against the version before. From 700 px (`tablet:`, so an iPad mini held
   upright counts): the column is 720 px, headings 60 px, the goals a 2-column grid. From 1024 px (`lg:`), on the start
-  page and sessions only (`Base` prop `wide`): up to 1120 px, goals in 3 columns, and in each drill card the video fills
+  page and sessions only (`Base` prop `wide`): up to 1120 px, goals still in 2 columns and in 4 from 1280 px (`xl:`, since 2026-12-08: the groups hold 4, 4 and 2 goals, so 3 columns left single cards), and in each drill card the video fills
   the left column at 16:9, before and after play (a stretched dark box left a black band under the YouTube frame), with
   the text on the right. Replay is a bar on the video's bottom edge, inside the player box, so it stays on the video
   however long the text column gets (Volker, after testing on the iPad). The closing becomes one row under a rule: finish, feedback,

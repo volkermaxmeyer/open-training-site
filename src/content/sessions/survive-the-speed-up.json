@@ -82,12 +82,13 @@
   ],
   "status": "v1",
   "goal": {
-    "id": "win-fast-balls",
-    "label": "Win fast balls at the net",
-    "order": 3
+    "id": "handle-speed-ups",
+    "label": "Handle speed-ups",
+    "order": 5,
+    "phase": "At the kitchen line"
   },
   "next": {
-    "slug": "drives-that-hurt",
-    "title": "Drives That Hurt"
+    "slug": "hands-battle",
+    "title": "Hands Battle"
   }
 }

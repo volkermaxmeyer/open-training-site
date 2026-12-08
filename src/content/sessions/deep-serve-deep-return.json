@@ -83,10 +83,11 @@
   "goal": {
     "id": "serve-return-deep",
     "label": "Serve and return deep",
-    "order": 5
+    "order": 0,
+    "phase": "From the baseline"
   },
   "next": {
-    "slug": "read-and-choose",
-    "title": "Read and Choose"
+    "slug": "soft-third",
+    "title": "Soft Third"
   }
 }

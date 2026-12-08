@@ -17,7 +17,8 @@
   "tooHard": "Skip the close start and play only from the kitchen line, where you have the most time.",
   "goodLooksLike": "Every ball arrives at chest height, the elbow stays in front of the body, and you let the ball come to you instead of reaching for it.",
   "goals": [
-    "win-fast-balls"
+    "handle-speed-ups",
+    "win-the-hands-battle"
   ],
   "drill": {
     "id": "36",

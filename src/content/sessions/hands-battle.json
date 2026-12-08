@@ -1,0 +1,92 @@
+{
+  "slug": "hands-battle",
+  "title": "Hands Battle",
+  "competency": "Speedup/Hands",
+  "aim": "Win the fast exchange at the net: counter with a short swing, attack a spot and be ready for the ball that comes back, then fight it out live.",
+  "duration": 30,
+  "stages": [
+    {
+      "title": "Short Swing Counter",
+      "inShort": "A speeds up at B, and B counters with a short push and no backswing: first a block, then 30 % power, then 70–80 %.",
+      "rules": [
+        "A and B stand at the kitchen line, straight across. A hits firm balls at B's forehand side, from the body out to wide.",
+        "Round 1: B only blocks. Paddle out in front, elbow in front of the ribs, no backswing. 10 balls.",
+        "Round 2: B pushes through the ball by 15–30 cm at about 30 % power. 10 balls.",
+        "Round 3: the same short push at 70–80 % power. Set the paddle first, then accelerate. 10 balls.",
+        "Then swap roles."
+      ],
+      "tooEasy": "B plays a high, dead dink, and A speeds it up without warning: 8 of 10 at B's forehand, 2 down B's line. 5 of 10 clean counters is good.",
+      "tooHard": "B stays on round 2, and A hits slower, always to the same spot.",
+      "goodLooksLike": "B's counter goes back flat and low, and B's paddle ends in front of the body, never behind it.",
+      "drill": {
+        "id": "123",
+        "title": "Counter Window Progression (Block → Short Push → Power)",
+        "players": "2",
+        "watchUrl": "https://www.youtube.com/watch?v=g4gByF0fQpg&t=30",
+        "watchLabel": "Briones Pickleball Academy @0:30–3:38",
+        "videoId": "g4gByF0fQpg",
+        "start": 30,
+        "end": 218
+      }
+    },
+    {
+      "title": "Second Ball Wins",
+      "inShort": "A speeds up to a called spot, B counters, and A has to be ready for that counter before it comes.",
+      "rules": [
+        "A and B stand at the kitchen line, straight across. B plays a high, soft dink to the middle.",
+        "A calls a spot and speeds up to it: B's hip, B's paddle-side elbow (the \"chicken wing\") or the middle.",
+        "B counters. A's paddle is already up and pointing where the counter will come, before B hits.",
+        "A answers the counter, then the ball is dead.",
+        "5 balls per spot, then the next spot. After each spot, B says what gave the spot away. After all three, swap roles."
+      ],
+      "tooEasy": "A picks from the three spots without calling, and points count.",
+      "tooHard": "B sets the dink higher, so A has more time.",
+      "goodLooksLike": "A's speed-up hits the called spot, and A's paddle is back up in front before B's counter arrives.",
+      "drill": {
+        "id": "82",
+        "title": "Speedup–Counter–Reset Sequence (Hands-Battle Drill with Triangle Effect)",
+        "players": "2",
+        "watchUrl": "https://youtu.be/rLMit8Q4oTI?t=140",
+        "watchLabel": "tanner.pickleball @2:20–5:03",
+        "videoId": "rLMit8Q4oTI",
+        "start": 140,
+        "end": 303
+      }
+    },
+    {
+      "title": "Fight It Out",
+      "inShort": "A plants a high, dead dink, B has to speed it up, and then both fight the exchange out.",
+      "rules": [
+        "A and B stand at the kitchen line, straight across. A has a few balls in hand.",
+        "A plays a dead dink: a bit high and deep in the kitchen, at B's body, line or middle. A changes the spot every ball.",
+        "B must speed it up.",
+        "Then both play the exchange out until the point ends.",
+        "After about 10 balls, swap roles."
+      ],
+      "tooEasy": "A mixes in dinks that are too low to attack. B decides: speed up or dink. A wrong choice is a point for A.",
+      "tooHard": "A plants every dead dink in the same spot, only cross-court or only down the line.",
+      "goodLooksLike": "After the speed-up, B's paddle is back up in front before A's answer arrives.",
+      "drill": {
+        "id": "37",
+        "title": "Dead-Dink → Speedup → Hands Battle",
+        "players": "2",
+        "watchUrl": "https://youtu.be/ThOobf1o4EI?t=156",
+        "watchLabel": "tanner.pickleball @2:36–5:00",
+        "videoId": "ThOobf1o4EI",
+        "start": 156,
+        "end": 300
+      }
+    }
+  ],
+  "status": "draft",
+  "goal": {
+    "id": "win-the-hands-battle",
+    "label": "Win the hands battle",
+    "order": 6,
+    "phase": "At the kitchen line"
+  },
+  "next": {
+    "slug": "lob-game",
+    "title": "Lob Game"
+  }
+}

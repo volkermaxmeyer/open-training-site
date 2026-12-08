@@ -21,7 +21,7 @@
         "title": "Wall taps",
         "players": "Wall",
         "watchUrl": "https://youtu.be/AAAAAAA1111?t=10",
-        "watchLabel": "Wall taps @0:10\u20131:10",
+        "watchLabel": "Wall taps @0:10–1:10",
         "videoId": "AAAAAAA1111",
         "start": 10,
         "end": 70
@@ -65,7 +65,8 @@
   "goal": {
     "id": "fixture-goal",
     "label": "Hit soft balls",
-    "order": 0
+    "order": 0,
+    "phase": "From the baseline"
   },
   "next": {
     "slug": "steady-lobs",

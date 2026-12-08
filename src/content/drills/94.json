@@ -17,7 +17,8 @@
   "tooHard": "Shuffle slowly and go for one round only.",
   "goodLooksLike": "The paddles stay in front of the body while moving, and the rally survives the turn at the sideline.",
   "goals": [
-    "win-fast-balls"
+    "handle-speed-ups",
+    "win-the-hands-battle"
   ],
   "drill": {
     "id": "94",

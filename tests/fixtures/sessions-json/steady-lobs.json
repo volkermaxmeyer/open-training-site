@@ -62,6 +62,7 @@
   "goal": {
     "id": "other-goal",
     "label": "Lob better",
-    "order": 1
+    "order": 1,
+    "phase": "At the kitchen line"
   }
 }

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-28",
+ "as_of": "2026-12-08",
  "totals": {
   "drills": 121,
   "tested": 11,
@@ -8,7 +8,7 @@
   "plays": 40,
   "combos": 19,
   "games": 31,
-  "web_sessions": 9,
+  "web_sessions": 10,
   "themes": 13
  },
  "shots": [

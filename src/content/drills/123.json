@@ -17,7 +17,8 @@
   "tooHard": "B stays on round 2, and A feeds slower, always to the same spot.",
   "goodLooksLike": "B's counter goes back flat and low over the net, and B's paddle ends in front of the body, never behind it.",
   "goals": [
-    "win-fast-balls"
+    "handle-speed-ups",
+    "win-the-hands-battle"
   ],
   "drill": {
     "id": "123",

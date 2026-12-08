@@ -16,7 +16,7 @@ I coach the advanced group in my pickleball club. I play along on one court, and
 
 ## What it does
 
-The start page asks what the group wants to get better at and offers nine goals, such as "Win the dink battle". Each goal opens a 30-minute session of three drills. A drill card shows one sentence, the part of a coach's video that demonstrates the drill (it plays inside the card after a tap), the rules, how to make it easier or harder, and what good looks like. A short form at the end asks whether the session worked without anyone explaining it.
+The start page asks what the group wants to get better at and offers ten goals, such as "Win the dink battle". Each goal opens a 30-minute session of three drills. A drill card shows one sentence, the part of a coach's video that demonstrates the drill (it plays inside the card after a tap), the rules, how to make it easier or harder, and what good looks like. A short form at the end asks whether the session worked without anyone explaining it.
 
 ## Where it comes from
 
@@ -55,7 +55,7 @@ Claude Code wrote most of the code and much of the content. I set the goal, the 
 
 ## Status
 
-Live since November 2026 with nine sessions. Groups beyond my own have not used it yet. A lean test through the club's coaches runs until January 2027: do groups play a session and come back to it?
+Live since November 2026 with nine sessions, ten since December. Groups beyond my own have not used it yet. A lean test through the club's coaches runs until January 2027: do groups play a session and come back to it?
 
 ## How the site works
 

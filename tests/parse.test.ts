@@ -132,6 +132,8 @@ describe("In short and goal", () => {
     const goals = new Map([["g1", { label: "Hit soft balls", order: 0 }]]);
     const withGoal = session.replace("publish: false\n", "publish: false\ngoal: g1\n");
     expect(parseSession(withGoal, drills, goals).goal).toEqual({ id: "g1", label: "Hit soft balls", order: 0 });
+    const phased = new Map([["g1", { label: "Hit soft balls", order: 0, phase: "From the baseline" }]]);
+    expect(parseSession(withGoal, drills, phased).goal).toEqual({ id: "g1", label: "Hit soft balls", order: 0, phase: "From the baseline" });
     expect(parseSession(session, drills, goals).goal).toBeUndefined();
     expect(fails(withGoal.replace("goal: g1", "goal: nope")).reason).toMatch(/unknown id 'nope'/);
   });

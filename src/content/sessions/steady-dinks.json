@@ -86,10 +86,11 @@
   "goal": {
     "id": "win-the-dink-battle",
     "label": "Win the dink battle",
-    "order": 1
+    "order": 4,
+    "phase": "At the kitchen line"
   },
   "next": {
-    "slug": "soft-third",
-    "title": "Soft Third"
+    "slug": "survive-the-speed-up",
+    "title": "Survive the Speed-up"
   }
 }

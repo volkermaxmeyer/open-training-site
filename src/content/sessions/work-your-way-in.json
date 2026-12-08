@@ -83,7 +83,8 @@
   "goal": {
     "id": "get-to-the-kitchen",
     "label": "Get to the kitchen",
-    "order": 0
+    "order": 3,
+    "phase": "From the baseline"
   },
   "next": {
     "slug": "steady-dinks",

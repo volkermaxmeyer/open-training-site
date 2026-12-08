@@ -82,11 +82,12 @@
   "status": "v1",
   "goal": {
     "id": "move-as-a-team",
-    "label": "Move as a team",
-    "order": 7
+    "label": "Stack without leaving gaps",
+    "order": 9,
+    "phase": "The whole game"
   },
   "next": {
-    "slug": "lob-game",
-    "title": "Lob Game"
+    "slug": "deep-serve-deep-return",
+    "title": "Deep Serve, Deep Return"
   }
 }

@@ -82,11 +82,12 @@
   "status": "v1",
   "goal": {
     "id": "third-shot-land-soft",
-    "label": "Land a soft third shot",
-    "order": 2
+    "label": "Land your third-shot drop",
+    "order": 1,
+    "phase": "From the baseline"
   },
   "next": {
-    "slug": "survive-the-speed-up",
-    "title": "Survive the Speed-up"
+    "slug": "drives-that-hurt",
+    "title": "Drives That Hurt"
   }
 }

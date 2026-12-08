@@ -68,8 +68,8 @@ export function readGoals(vaultDir: string): Goals {
   if (!existsSync(path)) return new Map();
   const m = readFileSync(path, "utf8").match(/```json schema\n([\s\S]*?)\n```/);
   if (!m) throw new PublishError("datenmodell.md", "no ```json schema block");
-  const list: { id: string; label: string }[] = JSON.parse(m[1]).player_goals ?? [];
-  return new Map(list.map((g, order) => [g.id, { label: g.label, order }]));
+  const list: { id: string; label: string; phase?: string }[] = JSON.parse(m[1]).player_goals ?? [];
+  return new Map(list.map((g, order) => [g.id, { label: g.label, order, ...(g.phase ? { phase: g.phase } : {}) }]));
 }
 
 function schemaBlock(vaultDir: string): Record<string, any> | null {

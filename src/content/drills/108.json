@@ -17,7 +17,8 @@
   "tooHard": "Move further back for more time, and play at medium pace.",
   "goodLooksLike": "Each swing ends with the weight on the front foot, and the ball travels low and fast over the net instead of floating up.",
   "goals": [
-    "win-fast-balls"
+    "handle-speed-ups",
+    "win-the-hands-battle"
   ],
   "drill": {
     "id": "108",

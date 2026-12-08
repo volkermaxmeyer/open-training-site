@@ -7,7 +7,7 @@ const STAGES = 3;
 export const MAX_RULES = 6;
 export const MAX_IN_SHORT = 160;
 
-export type Goals = Map<string, { label: string; order: number }>;
+export type Goals = Map<string, { label: string; order: number; phase?: string }>;
 
 export function labelled(block: string, label: string): string {
   const m = block.match(

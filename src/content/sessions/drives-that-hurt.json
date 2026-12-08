@@ -84,10 +84,11 @@
   "goal": {
     "id": "drives-that-hurt",
     "label": "Hit drives that hurt",
-    "order": 4
+    "order": 2,
+    "phase": "From the baseline"
   },
   "next": {
-    "slug": "deep-serve-deep-return",
-    "title": "Deep Serve, Deep Return"
+    "slug": "work-your-way-in",
+    "title": "Work Your Way In"
   }
 }

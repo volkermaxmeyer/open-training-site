@@ -82,7 +82,8 @@
   "goal": {
     "id": "pick-the-right-shot",
     "label": "Pick the right shot",
-    "order": 6
+    "order": 8,
+    "phase": "The whole game"
   },
   "next": {
     "slug": "move-as-one",

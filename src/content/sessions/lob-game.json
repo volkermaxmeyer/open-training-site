@@ -84,11 +84,12 @@
   "status": "v1",
   "goal": {
     "id": "special-shots",
-    "label": "Add a shot to your game",
-    "order": 8
+    "label": "Win with lobs and overheads",
+    "order": 7,
+    "phase": "At the kitchen line"
   },
   "next": {
-    "slug": "work-your-way-in",
-    "title": "Work Your Way In"
+    "slug": "read-and-choose",
+    "title": "Read and Choose"
   }
 }
