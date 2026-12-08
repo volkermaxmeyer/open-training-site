@@ -53,7 +53,7 @@ describe("shots area (2026-11-07)", () => {
     // target group (decision-log 2026-11-11): the level chip stands on start, shots and every session page
     expect(chip(index, "data-level")).toEqual(["Advanced (around 4.0+)"]);
     expect(chip(html("shots/index.html"), "data-level")).toEqual(["Advanced (around 4.0+)"]);
-    for (const f of walk(join(out, "s")).filter((f) => f.endsWith("index.html"))) {
+    for (const f of walk(join(out, "s")).filter((f) => f.endsWith("index.html") && !/\/(worked|didnt)\//.test(f))) {
       const page = readFileSync(f, "utf8");
       expect(chip(page, "data-level"), f).toEqual(["Advanced (around 4.0+)"]);
       expect(page, f).toMatch(/<meta property="og:description" content="\d+ min · [^"]*Advanced \(around 4\.0\+\) · free, no login"/);
@@ -168,8 +168,26 @@ describe("built site", () => {
     expect(html("s/warm-hands/index.html")).not.toContain("data-session-badge");
   });
 
-  it("feedback link carries ?session=<slug>", () => {
-    expect(html("s/warm-hands/index.html")).toMatch(/href="[^"]*\?session=warm-hands" target="_blank" rel="noopener"/);
+  it("a session ends with two thumbs, each with its own thanks page that counts and offers a comment", () => {
+    for (const slug of ["warm-hands", "steady-lobs"]) {
+      const page = html(`s/${slug}/index.html`);
+      expect(page).not.toContain("tally.so");
+      expect(page).toContain("How did it go?");
+      for (const [vote, label, heading, question] of [
+        ["worked", "Worked", "Counted. Thanks!", "Anything else?"],
+        ["didnt", "Didn't", "Noted. Thanks!", "What got in the way?"],
+      ]) {
+        const link = page.match(new RegExp(`<a[^>]*data-vote="${vote}"[^>]*>[\\s\\S]*?</a>`))?.[0] ?? "";
+        expect(link).toContain(`href="/s/${slug}/${vote}/"`);
+        expect(text(link).replace("&#39;", "'")).toContain(label);
+        const thanks = html(`s/${slug}/${vote}/index.html`);
+        expect(thanks).toContain('<meta name="robots" content="noindex">');
+        for (const s of [`>${heading}</h1>`, `>${question}</p>`, "Leave a comment<span"]) expect(thanks).toContain(s);
+        const href = thanks.match(/href="(https:\/\/tally\.so[^"]*)" target="_blank" rel="noopener"/)?.[1].replace(/&amp;|&#38;/g, "&");
+        expect(href).toBe(`https://tally.so/r/test?session=${slug}&vote=${vote}`);
+        expect(thanks.includes("data-next")).toBe(page.includes("data-next"));
+      }
+    }
   });
 
   it("index asks the goal question with one button per goal, in goal order", () => {
@@ -251,11 +269,12 @@ describe("built site", () => {
     expect(page).toMatch(/<link rel="preload" href="[^"]+\.woff2" as="font" type="font\/woff2" crossorigin/);
   });
 
-  it("next box only when next is set, after the feedback button", () => {
+  it("next box only when next is set, after the thumbs", () => {
     const page = html("s/warm-hands/index.html");
     expect(page).toMatch(/data-next[^>]*href="\/s\/steady-lobs\/"/);
     expect(text(page)).toContain("Next: Lob better →"); // the next session's goal, not its title (1.040)
-    expect(page.indexOf("data-next")).toBeGreaterThan(page.indexOf("?session=warm-hands"));
+    expect(page.indexOf("data-vote")).toBeGreaterThan(-1);
+    expect(page.indexOf("data-next")).toBeGreaterThan(page.indexOf("data-vote"));
     expect(html("s/steady-lobs/index.html")).not.toContain("data-next");
     // aim only in the link preview, not on the page (Volker 2026-11-04)
     expect(page).toContain('<meta name="description" content="Keep a soft rally going for ten shots in a row.">');
@@ -416,10 +435,10 @@ describe("built site", () => {
     expect(html("index.html")).not.toContain(">v local<");
   });
 
-  it("finish moment sits once before the feedback button; the favicon is the pickleball", () => {
+  it("finish moment sits once before the thumbs; the favicon is the pickleball", () => {
     const page = html("s/warm-hands/index.html");
     expect(page.match(/data-finish/g)).toHaveLength(1);
-    expect(page.indexOf("data-finish")).toBeLessThan(page.indexOf("?session=warm-hands"));
+    expect(page.indexOf("data-finish")).toBeLessThan(page.indexOf("data-vote"));
     expect(page).toMatch(/That's 30 minutes\.\s*<span[^>]*>Good rally, everyone\.<\/span>/);
     for (const icon of ["favicon.ico", "favicon.svg", "apple-touch-icon.png"]) expect(page).toContain(`href="/${icon}?v=2"`);
     const fav = readFileSync(join(out, "favicon.svg"), "utf8");

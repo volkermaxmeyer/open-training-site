@@ -2,6 +2,7 @@
 
 One line per site version, newest first. The version goes up by 0.001 with every push to main (see README, "Version").
 
+- 1.059 · 2026-12-08 · Sessions end with two thumbs ("How did it go?") and an optional comment, instead of "Tell us how it went"; privacy page updated.
 - 1.058 · 2026-12-08 · Ten goals in the order of a rally under three dividers; new session Hands Battle; goals reworded; Under the hood counts 10 sessions.
 - 1.057 · 2026-11-28 · Under the hood: 121 drills (drill 124)
 - 1.056 · 2026-11-28 · Under the hood, When tab: "Which shot, where" shows Baseline, Transition and Kitchen line with one row per category, instead of one bar per phase; the phase tiles wrap on narrow tablets.

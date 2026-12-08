@@ -44,8 +44,8 @@ Deviations from Y2K, each for the 7:1 rule or a site constraint:
 | Card | `--color-card` | stage cards, session list items |
 | Text on dark | `--color-on-ink` | text on `--color-ink` buttons |
 | Stage blocks | `--color-stage-1`, `--color-stage-2`, `--color-stage-3` | the number block of each stage card (blue, purple, yellow); `--color-stage-3` also marks the "Footwork & positioning" parts in the When tab bars of "Under the hood" |
-| Go | `--color-go` | the feedback button (neon green); also the shot parts in the When tab bars of "Under the hood" |
-| Warn | `--color-warn` | the one-line four-on-court rule and the chips for a drill that needs more people (light red, ink text) |
+| Go | `--color-go` | the thumb "Worked" and its thanks page (neon green); also the shot parts in the When tab bars of "Under the hood" |
+| Warn | `--color-warn` | the one-line four-on-court rule, the chips for a drill that needs more people, and the thumb "Didn't" with its thanks page (light red, ink text) |
 | Chip | `--color-chip` | player-count chips (light periwinkle, ink text) |
 
 ## Type
@@ -64,8 +64,8 @@ Deviations from Y2K, each for the 7:1 rule or a site constraint:
 ## Shapes
 
 - Corners: 0 radius everywhere.
-- Borders: 2 px in `--color-ink` around cards, the feedback button and between card sections.
-- Shadow: hard offset, 6 px right and down, in `--color-ink`, no blur. Only on cards and the feedback button.
+- Borders: 2 px in `--color-ink` around cards, the thumbs and between card sections.
+- Shadow: hard offset, 6 px right and down, in `--color-ink`, no blur. Only on cards and the thumbs.
 
 ## Patterns
 
@@ -89,7 +89,10 @@ Deviations from Y2K, each for the 7:1 rule or a site constraint:
   2026-11-04).
 - **Badges:** none. The session badge under the title and the per-drill "New — tell us how it went" badge were both
   removed on 2026-11-04 (Volker). The `isNew` field was removed from the data the same day.
-- **Feedback button:** after the last card, `--color-go` with the card border and shadow. Below it, when the next
+- **Thumbs** (Volker, 2026-12-08; replace the button "Tell us how it went"): after the last card "How did it go?" with two
+  equal links, 👍 Worked on `--color-go` and 👎 Didn't on `--color-warn`, with the card border and shadow. Each opens its own
+  thanks page (`/s/<slug>/worked/`, `/didnt/`, noindex), so a tap counts as a page view without any script; the page asks
+  one question and offers "Leave a comment" (Tally, new tab). Deliberately no reasons and no tips. Below the thumbs, when the next
   session is published, a card-style link "Got another 30 min? Next: …" naming the next session's goal, not its title
   (1.040: the title meant nothing to a new player; goal + title took three lines at 360 px).
 - **Start page:** the goal question as the display heading, then one card-style button per goal: the goal label large, a
@@ -134,8 +137,8 @@ Deviations from Y2K, each for the 7:1 rule or a site constraint:
   page and sessions only (`Base` prop `wide`): up to 1120 px, goals still in 2 columns and in 4 from 1280 px (`xl:`, since 2026-12-08: the groups hold 4, 4 and 2 goals, so 3 columns left single cards), and in each drill card the video fills
   the left column at 16:9, before and after play (a stretched dark box left a black band under the YouTube frame), with
   the text on the right. Replay is a bar on the video's bottom edge, inside the player box, so it stays on the video
-  however long the text column gets (Volker, after testing on the iPad). The closing becomes one row under a rule: finish, feedback,
-  next, all 96 px high. Text pages (About, Imprint, Privacy) share the same 1120 px frame but keep their text at
+  however long the text column gets (Volker, after testing on the iPad). The closing becomes one row under a rule: finish, thumbs,
+  next, at least 96 px high. Text pages (About, Imprint, Privacy) share the same 1120 px frame but keep their text at
   a 600 px measure from 700 px, about 74 characters (684 px ran to ~88 a line, and 65ch is wider still in the system font; audit 2026-11-07), left-aligned, so the footer links never move between pages; `scrollbar-gutter: stable` keeps short pages from
   sitting 7 px off where scrollbars take space (Volker, 2026-11-07). The start page question has no line-length cap
   on purpose: a 16ch cap broke it into three short lines on a laptop, and Volker wants the full width used (one line from
@@ -154,7 +157,7 @@ Deviations from Y2K, each for the 7:1 rule or a site constraint:
 - **Delight (2026-11-04):** one authored mark and one authored moment.
   - **The pickleball** (`Ball.astro`, the same drawing as `public/favicon.svg` and `apple-touch-icon.png`): a
     `--color-go` disc, 4 px ink outline, seven ink holes. It replaces the Astro default favicon.
-  - **The finish:** before the feedback button, the ball plus "That's 30 minutes. / Good rally, everyone." The ball
+  - **The finish:** before the thumbs, the ball plus "That's 30 minutes. / Good rally, everyone." The ball
     drops in and bounces once as it scrolls into view. This is CSS only (scroll timeline), skipped for reduced motion, and
     static where unsupported. No other motion on the site.
 - **Video in the card (2026-11-04):** for a drill whose Watch line has an end time (`@1:41–2:41`), the stage card shows

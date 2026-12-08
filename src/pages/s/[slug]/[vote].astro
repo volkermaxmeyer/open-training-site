@@ -1,0 +1,42 @@
+---
+// Thanks page after a thumb (Volker, 2026-12-08): the page view is the count, the comment is optional.
+import { getCollection } from "astro:content";
+import Base from "../../../layouts/Base.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import NextSession from "../../../components/NextSession.astro";
+import { commentUrl, votes, type Vote } from "../../../lib/feedback";
+import { site } from "../../../site.config";
+
+export async function getStaticPaths() {
+  const sessions = await getCollection("sessions");
+  const goalOf = new Map(sessions.map((s) => [s.data.slug, s.data.goal?.label]));
+  return sessions.flatMap((s) =>
+    (Object.keys(votes) as Vote[]).map((vote) => ({
+      params: { slug: s.data.slug, vote },
+      props: { session: s.data, vote, nextLabel: s.data.next ? (goalOf.get(s.data.next.slug) ?? s.data.next.title) : undefined },
+    })),
+  );
+}
+
+const { session, vote, nextLabel } = Astro.props;
+const { heading, question, tone } = votes[vote];
+---
+
+<Base noindex title={`${heading} | ${site.name}`}>
+  <Breadcrumbs items={[{ label: "Goals", href: "/" }, { label: session.title, href: `/s/${session.slug}/` }]} />
+  <section data-thanks={vote} class="mt-2 border-2 border-ink bg-card shadow-[6px_6px_0_var(--color-ink)]">
+    <h1 class:list={["border-b-2 border-ink p-4 font-display text-[36px] leading-none font-bold text-balance", tone]}>{heading}</h1>
+    <div class="p-4">
+      <p class="font-head text-xl font-bold">{question}</p>
+      <a
+        href={commentUrl(session.slug, vote)}
+        target="_blank"
+        rel="noopener"
+        class="mt-4 flex min-h-14 items-center justify-center border-2 border-ink bg-card px-4 font-head text-lg font-bold"
+      >
+        Leave a comment<span class="sr-only"> (opens in a new tab)</span>
+      </a>
+    </div>
+  </section>
+  {session.next && nextLabel && <div class="lg:mt-7"><NextSession slug={session.next.slug} label={nextLabel} /></div>}
+</Base>

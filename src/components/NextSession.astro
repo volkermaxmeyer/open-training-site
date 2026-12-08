@@ -1,0 +1,16 @@
+---
+interface Props {
+  slug: string;
+  label: string;
+}
+const { slug, label } = Astro.props;
+---
+
+<a
+  data-next
+  href={`/s/${slug}/`}
+  class="mt-7 block min-h-14 border-2 border-ink bg-card p-4 shadow-[6px_6px_0_var(--color-ink)] lg:mt-0 lg:flex lg:min-h-[96px] lg:flex-col lg:justify-center active:translate-x-1 active:translate-y-1 active:shadow-none [@media(hover:hover)]:hover:translate-x-0.5 [@media(hover:hover)]:hover:translate-y-0.5 [@media(hover:hover)]:hover:shadow-[3px_3px_0_var(--color-ink)]"
+>
+  <span class="block font-head text-[14px] font-semibold tracking-[0.08em] text-ink-soft uppercase">Got another 30 min?</span>
+  <span class="mt-1 block font-head text-[22px] leading-tight font-bold">Next: {label} →</span>
+</a>

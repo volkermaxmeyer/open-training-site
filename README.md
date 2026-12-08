@@ -70,7 +70,7 @@ private notes ──publish script──▶ src/content/sessions/*.json ──gi
 - **Content is JSON, not copied notes.** `scripts/publish.ts` reads the sessions marked for publishing and builds
   each one from named fields only, so private notes and links never reach the repo. The site validates the JSON
   against `src/lib/session-schema.ts`.
-- **Feedback** goes to a Tally form; the link carries the session slug as a hidden field. Answers stay in Tally.
+- **Feedback** is a thumb at the end of a session. Each thumb opens its own small page, so a tap is counted as a page view. An optional comment goes to a Tally form; the link carries session and thumb as hidden fields. Comments stay in Tally.
 - **Visitor statistics** come from Vercel Web Analytics: no cookies, no personal profiles. **Loading times** come from Vercel Speed Insights (since 2026-11-09), also cookieless; both are named on the privacy page.
 - **Every deploy is checkable.** The site serves `version.txt` with the commit it was built from;
   `scripts/check-deploy.ts` polls it until the pushed commit is live.

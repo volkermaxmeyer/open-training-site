@@ -1,6 +1,6 @@
 export const site = {
   name: "Open Training",
-  tallyFormUrl: process.env.TALLY_FORM_URL ?? "https://tally.so/r/rD5DBL",
+  tallyFormUrl: process.env.TALLY_FORM_URL ?? "https://tally.so/r/jeyz1Q",
   contactEmail: "pickleballinberlin@gmail.com",
   imprint: {
     name: "Volker Max Meyer",
