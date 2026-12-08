@@ -2,6 +2,7 @@
 
 One line per site version, newest first. The version goes up by 0.001 with every push to main (see README, "Version").
 
+- 1.061 · 2026-12-08 · Drill pages published or updated: 09, 107, 13, 25, 27, 29, 30, 35, 40, 42, 48, 49, 52, 53, 77, 79, 85, 93, 98.
 - 1.060 · 2026-12-08 · Sessions published or updated: drives-that-hurt, lob-game, read-and-choose. Drill pages published or updated: 01, 07, 108, 109, 110, 111, 115, 119, 24, 86, 89, 92, 94. Taken offline: 106.
 - 1.059 · 2026-12-08 · Sessions end with two thumbs ("How did it go?") and an optional comment, instead of "Tell us how it went"; privacy page updated.
 - 1.058 · 2026-12-08 · Ten goals in the order of a rally under three dividers; new session Hands Battle; goals reworded; Under the hood counts 10 sessions.

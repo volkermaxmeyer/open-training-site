@@ -22,7 +22,10 @@
     "id": "40",
     "title": "Spot-Targeting Speedup (5 Spots)",
     "players": "2",
-    "watchUrl": "https://youtu.be/eyGO7QJ8ez4?t=400",
-    "watchLabel": "John Cincola Pickleball @6:40"
+    "watchUrl": "https://youtu.be/eyGO7QJ8ez4?t=126",
+    "watchLabel": "John Cincola Pickleball @2:06–9:02",
+    "videoId": "eyGO7QJ8ez4",
+    "start": 126,
+    "end": 542
   }
 }
