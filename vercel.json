@@ -14,6 +14,8 @@
     { "source": "/drill/102", "destination": "/shots/reset/", "permanent": false },
     { "source": "/drill/102/", "destination": "/shots/reset/", "permanent": false },
     { "source": "/drill/105", "destination": "/shots/special-shots/", "permanent": false },
-    { "source": "/drill/105/", "destination": "/shots/special-shots/", "permanent": false }
+    { "source": "/drill/105/", "destination": "/shots/special-shots/", "permanent": false },
+    { "source": "/drill/106", "destination": "/shots/return/", "permanent": false },
+    { "source": "/drill/106/", "destination": "/shots/return/", "permanent": false }
   ]
 }
