@@ -23,6 +23,9 @@
     "title": "Switcheroo — Off-Hand Deception Progression",
     "players": "2",
     "watchUrl": "https://www.youtube.com/watch?v=l__Qq4ySh-I&t=30",
-    "watchLabel": "Pickleballdotcom @0:30"
+    "watchLabel": "Pickleballdotcom @0:30–1:00",
+    "videoId": "l__Qq4ySh-I",
+    "start": 30,
+    "end": 60
   }
 }
