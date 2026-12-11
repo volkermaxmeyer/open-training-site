@@ -2,6 +2,7 @@
   "id": "89",
   "cardTitle": "Slice Against Topspin",
   "shot": "Dink",
+  "variant": "Slice dink",
   "tested": false,
   "inShort": "A plays only topspin dinks, and B answers every one with slice to keep it low. After 5 minutes, swap roles.",
   "rules": [

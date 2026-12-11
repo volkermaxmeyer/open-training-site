@@ -2,6 +2,7 @@
   "id": "31",
   "cardTitle": "One Side Attacks",
   "shot": "Volley",
+  "variant": "Counter",
   "role": "defend",
   "tested": false,
   "inShort": "A and B dink, only A may suddenly hit hard, and B blocks or counters without ever attacking.",
