@@ -2,6 +2,7 @@
 
 One line per site version, newest first. The version goes up by 0.001 with every push to main (see README, "Version").
 
+- 1.068 · 2026-12-11 · Sessions published or updated: soft-third.
 - 1.067 · 2026-12-11 · Sessions published or updated: deep-serve-deep-return, drives-that-hurt, lob-game, read-and-choose, steady-dinks.
 - 1.066 · 2026-12-11 · Shot tiles: drill counts in Poppins instead of Crimson Text; Crimson Text now only for page titles
 - 1.065 · 2026-12-11 · Card numbers calmer: drill card, stage card and jump bar numbers in Poppins instead of Crimson Text
