@@ -2,6 +2,7 @@
 
 One line per site version, newest first. The version goes up by 0.001 with every push to main (see README, "Version").
 
+- 1.064 · 2026-12-11 · Every card on a shot page shows a label (its variant, else the shot); shared drill links name the shot in the preview.
 - 1.063 · 2026-12-11 · Overview: 122 drills, 102 cues (drill 125 Two Hands, Push It Out)
 - 1.062 · 2026-12-11 · Drill pages published or updated: 125.
 - 1.061 · 2026-12-08 · Drill pages published or updated: 09, 107, 13, 25, 27, 29, 30, 35, 40, 42, 48, 49, 52, 53, 77, 79, 85, 93, 98.
