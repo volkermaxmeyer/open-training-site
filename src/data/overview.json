@@ -1,9 +1,9 @@
 {
- "as_of": "2026-12-08",
+ "as_of": "2026-12-11",
  "totals": {
-  "drills": 121,
+  "drills": 122,
   "tested": 11,
-  "tactical_cues": 101,
+  "tactical_cues": 102,
   "mental_cues": 22,
   "plays": 40,
   "combos": 19,
@@ -199,8 +199,8 @@
   },
   {
    "name": "Reset",
-   "drills": 10,
-   "cues": 10,
+   "drills": 11,
+   "cues": 11,
    "plays": 1,
    "examples": [
     {
@@ -222,7 +222,7 @@
    "variants": [
     {
      "name": "Transition reset",
-     "drills": 7,
+     "drills": 8,
      "examples": [
       {
        "n": "22",
@@ -1351,7 +1351,7 @@
    },
    {
     "name": "Transition",
-    "drills": 20,
+    "drills": 21,
     "tested": 2,
     "plays": 3
    },
@@ -1438,17 +1438,17 @@
    },
    {
     "name": "Transition",
-    "drills": 20,
+    "drills": 21,
     "tested": 2,
     "rows": [
      {
       "name": "Reset",
-      "drills": 8,
+      "drills": 9,
       "detail": false,
       "parts": [
        {
         "name": "Reset",
-        "drills": 8,
+        "drills": 9,
         "kind": "shot"
        }
       ]
