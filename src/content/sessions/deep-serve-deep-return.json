@@ -10,14 +10,14 @@
       "inShort": "A serves 10 balls deep, and B calls each one in front of or behind the mark and counts the deep ones.",
       "rules": [
         "Mark the back third: put a shoe or bottle on each sideline, about 1.5 m in front of the far baseline.",
-        "A serves 10 balls cross-court, as in a game. No hurry: take your time between serves.",
+        "A serves 10 balls cross-court, as in a game. Take your time between serves.",
         "B stands outside the far sideline next to the mark, calls each serve \"in front\", \"behind\" or \"out\", and counts the deep ones out loud.",
         "Behind the mark counts as deep. A serve past the baseline is out.",
         "B collects the balls and rolls them back to A. After 10 serves, swap roles."
       ],
       "tooEasy": "9 of 10 land deep: keep the depth and change the spin, flat first, then topspin, then slice.",
       "tooHard": "Serves keep landing short: hit the first few on purpose past the baseline, then pull back until they land just inside.",
-      "goodLooksLike": "Most serves bounce behind the mark, and nobody is afraid of serving too long.",
+      "goodLooksLike": "Most serves bounce behind the mark, and the misses go long, not short.",
       "drill": {
         "id": "00",
         "title": "Julian Arnold Depth Drill (Serve)",
@@ -58,13 +58,13 @@
       "inShort": "Two against two: from the third shot on, the receiving team must volley every ball. Any bounce on their side is the servers' point.",
       "onlyTwo": "Play Drill 2 again: it only counts once 8 of 10 returns land deep.",
       "rules": [
-        "Four players, two teams of two, regular doubles. Serve and return as usual, and both bounce, as always. The serving team's third shot is a drop.",
-        "From the third shot on, the receiving team may not let any ball bounce on its side. Every ball has to be volleyed. As always, no volleying while standing in the kitchen.",
-        "If a ball bounces on the receivers' side, the serving team wins the point. The servers can also win it any other way. So after the return, get to the kitchen line fast.",
-        "The rule belongs to whoever receives, so it switches sides with the serve.",
-        "Rally scoring to 11, so every rally is a point. The team that wins the rally serves next."
+        "Two teams of two, regular doubles. Serve and return bounce as usual; the servers' third shot is a drop.",
+        "From the third shot on, the receivers must volley every ball. As always, no volleying while standing in the kitchen.",
+        "A bounce on the receivers' side is the servers' point, and they can also win it the normal way. So after the return, get to the kitchen line fast.",
+        "The rule is always for the receiving team, so it changes sides with the serve.",
+        "Rally scoring to 11. The team that wins the rally serves next."
       ],
-      "tooEasy": "The servers aim every drop at the returner's feet. Still easy: the servers may also drive the third shot hard, so the receivers have to read drop or drive while moving in.",
+      "tooEasy": "The servers aim every drop at the returner's feet. Even harder: the servers may also drive the third shot hard, so the receivers have to read drop or drive while moving in.",
       "tooHard": "The rule starts one ball later, with the fifth shot. Still too hard: the servers play an easy drop as the third, the receivers practise getting in and volleying it, and nobody keeps score.",
       "goodLooksLike": "The returner is at the kitchen line before the drop lands. At the line, balls are taken out of the air instead of left to bounce.",
       "drill": {

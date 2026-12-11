@@ -14,7 +14,7 @@
         "Can't reach it in the air? Step back, open the outside foot, let it bounce and hit it at the top of the bounce with a compact topspin swing.",
         "No half-volleys (hitting the ball just after it bounces, down at your feet). If B gets caught with one, the point goes to A."
       ],
-      "tooEasy": "A mixes good and weak drops on purpose, changes the depth, and makes the drops deeper and with more spin, so B has less time.",
+      "tooEasy": "A mixes good and weak drops on purpose, deeper and with more spin, so B has less time.",
       "tooHard": "A calls each drop as it goes: \"good\" or \"weak\".",
       "goodLooksLike": "B decides early, air or step back, and never ends up stuck with a half-volley.",
       "drill": {
@@ -56,14 +56,14 @@
       "title": "Wide or Middle",
       "inShort": "A plays a fixed style, and B picks where to dink to match it: half wide against an aggressive A, mostly wide against a passive A.",
       "rules": [
-        "A and B dink cross-court (diagonal) at the kitchen line. B places the dinks. A plays a fixed style for each round.",
-        "Round 1, A plays aggressive: takes every ball out of the air. B dinks about half wide, half to the middle, mixed, not strictly in turn.",
-        "Round 2, A plays passive: lets every ball bounce, steady. B dinks mostly wide, now and then to the middle or down the line.",
+        "A and B dink cross-court at the kitchen line. A plays a fixed style each round; B places the dinks.",
+        "Round 1, A plays aggressive and takes every ball out of the air. B dinks half wide, half middle, mixed, not in turn.",
+        "Round 2, A plays passive and lets every ball bounce. B dinks mostly wide, now and then middle or down the line.",
         "Before each round B says the split out loud: \"half and half\" or \"mostly wide\". No points.",
         "Pulled wide: B takes a drop step (a step back that makes room) and gets back toward the middle.",
-        "B attacks only a pop-up, and only when balanced. Never speed up off-balance."
+        "B attacks only a pop-up, and only when balanced."
       ],
-      "tooEasy": "Play for points: a pop-up B puts away scores. Harder still: A switches style at random each rally, and B reads it and changes the split live.",
+      "tooEasy": "Play for points: B scores a point for every pop-up B puts away. Even harder: A switches style at random each rally, and B reads it and changes the split live.",
       "tooHard": "Stay longer in one round with the same style, until B's split feels automatic.",
       "goodLooksLike": "A pop-up comes, and B puts it away from a balanced stance.",
       "drill": {

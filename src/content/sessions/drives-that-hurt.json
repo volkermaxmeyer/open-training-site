@@ -9,16 +9,16 @@
       "title": "Serve, Return, Drive, Counter",
       "inShort": "A serves and drives down the line, B returns, runs across to the kitchen and counters the drive.",
       "rules": [
-        "A serves cross-court from the right half (right as you face the net): into the back third, angled to B's forehand near the sideline, well over the net.",
-        "B returns back toward A, near the sideline, high enough to give you time. Then B runs diagonally across to the other side of the kitchen line.",
-        "A drives straight down the line at B's backhand. Only 40–60% power, 15–50 cm over the net.",
-        "B split-steps, then counters with a short two-handed backhand (lefties: forehand), down toward the floor and deep.",
-        "Stop after the counter and start again. Build it up: serve and return only until steady, then add the drive, then the counter. No points.",
-        "Swap roles after about 50 chains."
+        "A serves cross-court from the right half (as you face the net): deep, well over the net, to B's forehand near the sideline.",
+        "B returns toward A near the sideline, high enough to give you time, then runs diagonally to the other side of the kitchen line.",
+        "A drives down the line at B's backhand: 40–60% power, 15–50 cm over the net.",
+        "B split-steps and counters with a short two-handed backhand (lefties: forehand), down and deep.",
+        "Stop after the counter and start again. Build it up: serve and return until steady, then add the drive, then the counter. No points.",
+        "Swap roles after about 50 rounds."
       ],
-      "tooEasy": "Play the full chain each time and count clean chains out of 10. Then serve from the left half.",
+      "tooEasy": "Play the full round each time and count clean rounds out of 10. Then serve from the left half.",
       "tooHard": "B returns to the middle and runs to the middle of the kitchen line, and A drives down the middle. Less running.",
-      "goodLooksLike": "7 out of 10 chains with all four shots clean: serve deep near the sideline, return near the sideline, drive at the backhand low over the net, counter down and deep.",
+      "goodLooksLike": "7 out of 10 rounds with all four shots clean: serve deep near the sideline, return near the sideline, drive at the backhand low over the net, counter down and deep.",
       "drill": {
         "id": "101",
         "title": "First Four Shots — Down-the-Line Drive Chain (Worst-Case Reps)",
@@ -34,11 +34,10 @@
       "title": "The 60% Drive",
       "inShort": "B hits a compact drive at 60% power to the cones at A's feet, then runs in. A says how it arrived.",
       "rules": [
-        "Put two cones (or bottles) about 1.2–1.5 m behind the kitchen line on A's side. A stands there, like an opponent who has not reached the net yet.",
+        "Put two cones (or bottles) about 1.2–1.5 m behind the kitchen line on A's side. A stands there and stays still, like an opponent who has not reached the net yet.",
         "From the baseline, B plays a hybrid drive: a compact swing at about 60% power, aimed at the cones, so it arrives at A's ankles.",
         "A tries to block it back and tells B: good ankle height, too high or too fast.",
         "B runs in to the net right behind the hybrid drive.",
-        "A stands still for now.",
         "Swap roles after 8 balls."
       ],
       "tooEasy": "A moves sideways while B hits. B has to place the hybrid drive where A is moving to, or behind A.",
@@ -62,7 +61,7 @@
         "A and B both start at mid-court (halfway between baseline and kitchen line).",
         "A starts the ball at about half pace to B, then plays B's reply.",
         "Ball above A's waist: A hits a swinging volley (a full swing at the ball before it bounces) and charges the net behind it.",
-        "Ball too low, below the net: A does not force it and plays a reset. That is the right answer, not a mistake.",
+        "Ball too low, below the net: A does not force it and plays a reset. A reset here is the right answer.",
         "As soon as B has hit the first ball, B also moves forward. From there, play the point out, any shot allowed. No points yet."
       ],
       "tooEasy": "Keep score, first to 7. Whoever loses the point starts the next ball.",
