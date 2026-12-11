@@ -1,0 +1,32 @@
+{
+  "id": "125",
+  "cardTitle": "Two Hands, Push It Out",
+  "shot": "Reset",
+  "variant": "Transition reset",
+  "tested": false,
+  "inShort": "A feeds from the kitchen, by hand or with the paddle, and B resets every ball with both hands on the paddle, low into the kitchen without a pop-up.",
+  "rules": [
+    "A stands at the kitchen line, B halfway between the baseline and the kitchen.",
+    "A tosses by hand or feeds soft with the paddle: slow, straight at B, between waist and knee height.",
+    "B holds the paddle with both hands, arms soft.",
+    "B pushes the ball forward into the kitchen, no swing, no brushing up.",
+    "Count how many of 10 land in the kitchen without popping up.",
+    "After 10 balls, swap roles."
+  ],
+  "tooEasy": "A feeds topspin balls (aka rolls) and drives at about 60 % pace at B's feet. Even harder: every reset has to land in the middle of the kitchen.",
+  "tooHard": "A tosses by hand, from closer and slower, straight at the paddle.",
+  "goodLooksLike": "The reset comes out flat and drops into the kitchen, and B's paddle barely moves.",
+  "goals": [
+    "get-to-the-kitchen"
+  ],
+  "drill": {
+    "id": "125",
+    "title": "Twoey Platter Reset (Hand-Feed Progression)",
+    "players": "2",
+    "watchUrl": "https://www.youtube.com/watch?v=Nhc1Bdxs-fw&t=274",
+    "watchLabel": "Zane Navratil Pickleball @4:34–5:37",
+    "videoId": "Nhc1Bdxs-fw",
+    "start": 274,
+    "end": 337
+  }
+}
