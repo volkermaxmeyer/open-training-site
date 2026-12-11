@@ -29,7 +29,7 @@ const minPlayers = counts.length ? Math.min(...counts) : undefined;
           {t.count > 0 ? (
             <a data-shot-tile={shotSlug(t.shot)} href={t.href} class="flex h-full min-h-[6.5rem] flex-col justify-between gap-2 border-2 border-ink bg-card px-3.5 py-3 shadow-[6px_6px_0_var(--color-ink)] active:translate-x-1 active:translate-y-1 active:shadow-none [@media(hover:hover)]:hover:translate-x-0.5 [@media(hover:hover)]:hover:translate-y-0.5 [@media(hover:hover)]:hover:shadow-[3px_3px_0_var(--color-ink)]">
               <span class="font-head text-[19px] leading-tight font-bold">{shotLabel(t.shot)}</span>
-              <span class="font-display text-[40px] leading-none font-bold">{t.count}<span class="ml-1.5 font-head text-[14px] font-semibold">{t.count === 1 ? "drill" : "drills"}</span></span>
+              <span class="font-head text-[40px] leading-none font-bold">{t.count}<span class="ml-1.5 font-head text-[14px] font-semibold">{t.count === 1 ? "drill" : "drills"}</span></span>
             </a>
           ) : (
             <div data-shot-soon={shotSlug(t.shot)} class="flex h-full min-h-[6.5rem] flex-col justify-between gap-2 border-2 border-dashed border-ink bg-paper px-3.5 py-3">

@@ -50,8 +50,8 @@ Deviations from Y2K, each for the 7:1 rule or a site constraint:
 
 ## Type
 
-- **Headings, labels, buttons, card numbers:** Poppins 600/700 (`--font-head`); the numbers on drill and stage cards and in the jump bar moved from Crimson Text to Poppins 700, calmer (Volker, 2026-12-11). **Display** (page titles, drill counts on the shot
-  tiles): Crimson Text 700 (`--font-display`). Both OFL, latin subset only, bundled from Fontsource into the site's
+- **Headings, labels, buttons, card numbers:** Poppins 600/700 (`--font-head`); the numbers on drill and stage cards, in the jump bar and the drill counts on the shot tiles moved from Crimson Text to Poppins 700, calmer (Volker, 2026-12-11). **Display** (page titles): Crimson Text
+  700 (`--font-display`). Both OFL, latin subset only, bundled from Fontsource into the site's
   own assets (~41 KB woff2 in total).
 - **Body:** the system font (`--font-sans`). Chosen over Poppins on a phone: Poppins is wide and the rules are long;
   the narrower system font shortens each card and leaves room for clearer gaps between rules.
