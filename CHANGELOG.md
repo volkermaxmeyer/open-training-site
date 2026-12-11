@@ -2,6 +2,7 @@
 
 One line per site version, newest first. The version goes up by 0.001 with every push to main (see README, "Version").
 
+- 1.065 · 2026-12-11 · Card numbers calmer: drill card, stage card and jump bar numbers in Poppins instead of Crimson Text
 - 1.064 · 2026-12-11 · Every card on a shot page shows a label (its variant, else the shot); shared drill links name the shot in the preview.
 - 1.063 · 2026-12-11 · Overview: 122 drills, 102 cues (drill 125 Two Hands, Push It Out)
 - 1.062 · 2026-12-11 · Drill pages published or updated: 125.
