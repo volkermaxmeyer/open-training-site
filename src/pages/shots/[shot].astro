@@ -1,5 +1,6 @@
 ---
-// Shot page of the Shots area (2026-11-07): every released isolation drill of one shot, the variant as a label.
+// Shot page of the Shots area (2026-11-07): every released isolation drill of one shot, the variant as a label;
+// a drill without a variant shows the shot name, so every card carries one (Volker 2026-12-11).
 // Volley groups its drills under Attack · Defend · Basics by the card's role (2026-11-13); an empty heading is left out.
 import { getCollection } from "astro:content";
 import Base from "../../layouts/Base.astro";
@@ -44,7 +45,7 @@ const groups =
           <span class="flex min-w-0 flex-1 flex-col gap-2">
             <span class="block font-head text-[22px] leading-tight font-bold">{d.cardTitle}</span>
             <span class="flex flex-wrap gap-1.5">
-              {d.variant && <Chip data-variant>{d.variant}</Chip>}
+              <Chip data-variant>{d.variant ?? shotLabel(shot)}</Chip>
               <Chip tone="people" icon>{playersLabel(d.drill.players)}</Chip>
               {d.tested && <Chip>Tested on court</Chip>}
             </span>

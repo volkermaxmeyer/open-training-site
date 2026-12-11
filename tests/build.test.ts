@@ -81,7 +81,7 @@ describe("shots area (2026-11-07)", () => {
     const page = html("shots/dink/index.html");
     expect(page.match(/data-drill-link/g)).toHaveLength(2);
     expect(page).toContain('href="/drill/901/"');
-    expect(chip(page, "data-variant")).toEqual(["Cross-court dink"]);
+    expect(chip(page, "data-variant")).toEqual(["Cross-court dink", "Dink"]); // no variant: the shot name (2026-12-11)
     expect(existsSync(join(out, "shots/lob/index.html"))).toBe(true);
     expect(text(page)).toContain("A soft shot from the kitchen line into the opponents"); // explainer (1.040)
     expect(text(page)).not.toContain("Each drill repeats this one shot"); // one sentence only (1.041)
@@ -122,6 +122,8 @@ describe("shots area (2026-11-07)", () => {
     const page = html("drill/901/index.html");
     expect(page).toContain("data-drill-card");
     expect(text(page)).toContain("Tap It Soft");
+    expect(page).toContain("<title>Tap It Soft · Cross-court dink | Open Training</title>"); // name in link previews (2026-12-11)
+    expect(html("drill/902/index.html")).toMatch(/<title>[^<]* · Dink \| Open Training<\/title>/); // no variant: the shot
     expect(page).toContain('data-id="AAAAAAA9011"'); // in-card player
     expect(page).toMatch(/data-session-pointer href="\/s\/warm-hands\/"/);
     expect(html("drill/902/index.html")).toMatch(/data-session-pointer href="\/s\/warm-hands\/"/); // a stage of a session wins over its goal

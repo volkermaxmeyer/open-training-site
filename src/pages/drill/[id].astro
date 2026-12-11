@@ -23,7 +23,7 @@ const pointer = sessionPointer(card.id, card.goals, sessions);
 const wishUrl = `mailto:${site.contactEmail}?subject=${encodeURIComponent(`Shot or drill wish (from drill ${card.id})`)}`;
 ---
 
-<Base wide title={`${card.cardTitle} | ${site.name}`} description={card.inShort}>
+<Base wide title={`${card.cardTitle} · ${card.variant ?? shotLabel(card.shot)} | ${site.name}`} description={card.inShort}>
   <Breadcrumbs
     items={[
       { label: "Shots", href: "/shots/" },

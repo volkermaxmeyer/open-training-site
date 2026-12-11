@@ -36,28 +36,17 @@
    ],
    "variants": [
     {
-     "name": "Topspin dink",
-     "drills": 2,
-     "examples": [
-      {
-       "n": "28",
-       "title": "Two-Handed Backhand Dink Progression Drill (Introducing the Two-y)",
-       "tested": false
-      },
-      {
-       "n": "120",
-       "title": "Inside-Out Roll Placement (Left Side)",
-       "tested": false
-      }
-     ]
-    },
-    {
      "name": "Backhand dink",
-     "drills": 1,
+     "drills": 2,
      "examples": [
       {
        "n": "25",
        "title": "Backhand Cross-Court Rally Game (Oddside Mirror Drill)",
+       "tested": false
+      },
+      {
+       "n": "110",
+       "title": "Dink 70 (Cover-the-Zone Reach Drill)",
        "tested": false
       }
      ]
@@ -69,6 +58,39 @@
       {
        "n": "24",
        "title": "Cross-Court Dink Rally with Target Zone",
+       "tested": false
+      }
+     ]
+    },
+    {
+     "name": "Roll dink",
+     "drills": 1,
+     "examples": [
+      {
+       "n": "120",
+       "title": "Inside-Out Roll Placement (Left Side)",
+       "tested": false
+      }
+     ]
+    },
+    {
+     "name": "Slice dink",
+     "drills": 1,
+     "examples": [
+      {
+       "n": "89",
+       "title": "Spin-Continuation Dink Drill (Topspin vs Underspin)",
+       "tested": false
+      }
+     ]
+    },
+    {
+     "name": "Twoey dink",
+     "drills": 1,
+     "examples": [
+      {
+       "n": "28",
+       "title": "Two-Handed Backhand Dink Progression Drill (Introducing the Twoey)",
        "tested": false
       }
      ]
@@ -99,6 +121,27 @@
    ],
    "variants": [
     {
+     "name": "Counter",
+     "drills": 3,
+     "examples": [
+      {
+       "n": "31",
+       "title": "Speed-Up Game (one-sided) – Counter off the Dink Pattern",
+       "tested": false
+      },
+      {
+       "n": "70",
+       "title": "Triangle-Theory / Two-Ball Drill",
+       "tested": false
+      },
+      {
+       "n": "123",
+       "title": "Counter Window Progression (Block → Short Push → Power)",
+       "tested": false
+      }
+     ]
+    },
+    {
      "name": "Block",
      "drills": 2,
      "examples": [
@@ -110,22 +153,6 @@
       {
        "n": "35",
        "title": "Soft Hands Progression – Block Volley from the Kitchen to Midcourt",
-       "tested": false
-      }
-     ]
-    },
-    {
-     "name": "Counter",
-     "drills": 2,
-     "examples": [
-      {
-       "n": "70",
-       "title": "Triangle-Theory / Two-Ball Drill",
-       "tested": false
-      },
-      {
-       "n": "123",
-       "title": "Counter Window Progression (Block → Short Push → Power)",
        "tested": false
       }
      ]
@@ -163,12 +190,28 @@
      ]
     },
     {
+     "name": "Swinging volley",
+     "drills": 2,
+     "examples": [
+      {
+       "n": "95",
+       "title": "Swinging-Volley Charge (Transition Offense)",
+       "tested": false
+      },
+      {
+       "n": "108",
+       "title": "Long Hands (Off-the-Line Power Hands)",
+       "tested": false
+      }
+     ]
+    },
+    {
      "name": "Backhand slide",
      "drills": 1,
      "examples": [
       {
        "n": "42",
-       "title": "Colin Slide / Backhand Counter Drill",
+       "title": "Collin Slide / Backhand Counter Drill",
        "tested": false
       }
      ]
@@ -183,24 +226,13 @@
        "tested": false
       }
      ]
-    },
-    {
-     "name": "Swinging volley",
-     "drills": 1,
-     "examples": [
-      {
-       "n": "95",
-       "title": "Swinging-Volley Charge (Transition Offense)",
-       "tested": false
-      }
-     ]
     }
    ]
   },
   {
    "name": "Reset",
-   "drills": 11,
-   "cues": 11,
+   "drills": 10,
+   "cues": 10,
    "plays": 1,
    "examples": [
     {
@@ -237,6 +269,17 @@
       {
        "n": "20",
        "title": "Bounce-or-Air Decision Drill",
+       "tested": false
+      }
+     ]
+    },
+    {
+     "name": "Twoey reset",
+     "drills": 1,
+     "examples": [
+      {
+       "n": "125",
+       "title": "Twoey Reset (Hand-Feed Progression)",
        "tested": false
       }
      ]
@@ -301,7 +344,19 @@
      "tested": false
     }
    ],
-   "variants": []
+   "variants": [
+    {
+     "name": "Twoey drive",
+     "drills": 1,
+     "examples": [
+      {
+       "n": "48",
+       "title": "Lefty-Forehand Isolation",
+       "tested": false
+      }
+     ]
+    }
+   ]
   },
   {
    "name": "Speed-up",
@@ -311,12 +366,12 @@
    "examples": [
     {
      "n": "37",
-     "title": "Dead-Dink → Speedup → Hands Battle",
+     "title": "Dead-Dink → Speed-up → Hands Battle",
      "tested": false
     },
     {
      "n": "40",
-     "title": "Spot-Targeting Speedup (5 Spots)",
+     "title": "Spot-Targeting Speed-up (5 Spots)",
      "tested": false
     },
     {
@@ -426,10 +481,15 @@
   },
   {
    "name": "ATP",
-   "drills": 1,
+   "drills": 2,
    "cues": 2,
    "plays": 0,
    "examples": [
+    {
+     "n": "102",
+     "title": "ATP Pull-and-Defend (Advanced)",
+     "tested": false
+    },
     {
      "n": "105",
      "title": "ATP Cooperative Rally & Defense",
@@ -446,12 +506,12 @@
    "examples": [
     {
      "n": "68",
-     "title": "Ernie Anticipation Drill",
+     "title": "Erne Anticipation Drill",
      "tested": false
     },
     {
      "n": "103",
-     "title": "Ernie Live-Point Game",
+     "title": "Erne Live-Point Game",
      "tested": false
     }
    ],
@@ -1543,22 +1603,17 @@
         "kind": "shot"
        },
        {
+        "name": "ATP",
+        "drills": 2,
+        "kind": "shot"
+       },
+       {
         "name": "Erne",
         "drills": 2,
         "kind": "shot"
        },
        {
-        "name": "Reset",
-        "drills": 1,
-        "kind": "shot"
-       },
-       {
         "name": "Overhead",
-        "drills": 1,
-        "kind": "shot"
-       },
-       {
-        "name": "ATP",
         "drills": 1,
         "kind": "shot"
        },
