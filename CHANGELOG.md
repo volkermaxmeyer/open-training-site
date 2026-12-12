@@ -2,6 +2,7 @@
 
 One line per site version, newest first. The version goes up by 0.001 with every push to main (see README, "Version").
 
+- 1.071 · 2026-12-12 · Preview image for shared links: one image (ball, Court Cards, three stage colours) on every page
 - 1.070 · 2026-12-12 · Name: Court Cards; own address courtcards.org, the old vercel.app address forwards to it
 - 1.069 · 2026-12-12 · Page names: Under the hood and About say Under the hood, not overview; docs and code comments use the names from the information architecture
 - 1.068 · 2026-12-11 · Sessions published or updated: soft-third.
