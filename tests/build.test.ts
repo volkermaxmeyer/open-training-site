@@ -42,7 +42,7 @@ describe("placeholder guard", () => {
 });
 
 describe("shots area (2026-11-07)", () => {
-  it("start page has two tabs, Goals active", () => {
+  it("Goals home has two tabs, Goals active", () => {
     const index = html("index.html");
     expect(index).toMatch(/data-tab="goals"[^>]*aria-current="page"/);
     expect(index).toMatch(/href="\/shots\/"[^>]*data-tab="shots"/);
@@ -50,7 +50,7 @@ describe("shots area (2026-11-07)", () => {
     expect(html("shots/index.html")).toMatch(/data-tab="shots"[^>]*aria-current="page"/);
     expect(text(index)).toContain("Pick a goal, get three drills, play 30 minutes. Advanced (around 4.0+) Wall"); // the fixtures start with a wall
     expect(text(html("shots/index.html"))).toContain("Pick a shot and build it up from slow to full pace. Advanced (around 4.0+) 2+ players");
-    // target group (decision-log 2026-11-11): the level chip stands on start, shots and every session page
+    // target group (decision-log 2026-11-11): the level chip stands on start, shots and every Session Card
     expect(chip(index, "data-level")).toEqual(["Advanced (around 4.0+)"]);
     expect(chip(html("shots/index.html"), "data-level")).toEqual(["Advanced (around 4.0+)"]);
     for (const f of walk(join(out, "s")).filter((f) => f.endsWith("index.html") && !/\/(worked|didnt)\//.test(f))) {
@@ -72,12 +72,12 @@ describe("shots area (2026-11-07)", () => {
     expect(index).toMatch(/data-shot-tile="special-shots" href="\/shots\/special-shots\/"/);
     expect(text(index)).toContain("Special shots"); // the tile names it in the plural (Volker 2026-11-13)
     expect(index).toMatch(/data-shot-tile="dink" href="\/shots\/dink\/"/);
-    expect(index).toMatch(/data-shot-tile="lob" href="\/shots\/lob\/"/); // one drill opens its shot page too (1.040)
+    expect(index).toMatch(/data-shot-tile="lob" href="\/shots\/lob\/"/); // one drill opens its Shot overview too (1.040)
     expect(index).not.toMatch(/<a[^>]*data-shot-soon/); // a Coming soon tile is no link
     expect(text(index)).toContain("Coming soon");
   });
 
-  it("shot page lists its drills with the variant as a label", () => {
+  it("Shot overview lists its drills with the variant as a label", () => {
     const page = html("shots/dink/index.html");
     expect(page.match(/data-drill-link/g)).toHaveLength(2);
     expect(page).toContain('href="/drill/901/"');
@@ -118,7 +118,7 @@ describe("shots area (2026-11-07)", () => {
     expect(missing).toEqual([]);
   });
 
-  it("drill page shows the card and the session for points", () => {
+  it("Drill Card shows the card and the session for points", () => {
     const page = html("drill/901/index.html");
     expect(page).toContain("data-drill-card");
     expect(text(page)).toContain("Tap It Soft");
@@ -135,7 +135,7 @@ describe("shots area (2026-11-07)", () => {
     expect(page).toMatch(/data-wish href="mailto:[^"?]+\?subject=Shot%20or%20drill%20wish%20\(from%20drill%20901\)"/);
     expect(text(page)).toContain("Wish for a drill? Mail me");
     expect(page).toMatch(/data-wish-address[^>]*>or write to <span[^>]*>[^<]+@[^<]+<\/span>/); // for devices without a mail app
-    expect(page).not.toContain("tally.so"); // no feedback form on drill pages
+    expect(page).not.toContain("tally.so"); // no feedback form on Drill Cards
   });
 });
 
@@ -153,7 +153,7 @@ describe("built site", () => {
     expect(chip(index, "data-chip-extra")).toEqual(expect.arrayContaining(["Drill 2 needs 2 players", "Drill 3 needs 4 players"]));
   });
 
-  it("session page has 3 stage cards and 3 watch links", () => {
+  it("Session Card has 3 Stages and 3 watch links", () => {
     const page = html("s/warm-hands/index.html");
     expect(page.match(/data-stage-card/g)).toHaveLength(3);
     // exactly one YouTube link per card: the black button, or the tap-to-play area (a link without JavaScript)
@@ -206,7 +206,7 @@ describe("built site", () => {
     expect(index).toContain("Lob better");
   });
 
-  it("stage card: watch first, one visible sentence, two collapsed sections", () => {
+  it("Stage: watch first, one visible sentence, two collapsed sections", () => {
     const cards = html("s/warm-hands/index.html").match(/<section[^>]*data-stage-card[\s\S]*?<\/section>/g)!;
     expect(cards).toHaveLength(3);
     cards.forEach((c, i) => {
@@ -227,12 +227,12 @@ describe("built site", () => {
     expect(cards[2]).toMatch(/data-pair-hint[\s\S]*?Only two of you\?<\/span>\s*<span[^>]*>Play stage 2 again with a target\.</);
     expect(cards[2]).not.toContain("Add a target.</p>");
     expect(cards.map((c) => chip(c, "data-minutes")[0])).toEqual(["10 min", "10 min", "10 min"]);
-    // same wording as the start page, so both chips fit one row (layout pass 2026-11-04)
+    // same wording as Goals home, so both chips fit one row (layout pass 2026-11-04)
     expect(chip(page, "data-players-summary")[0]).toBe("Wall · Drill 2 needs 2 · Drill 3 needs 4");
   });
 
   const crumbText = (h: string) => text(h.match(/<nav aria-label="Breadcrumb"[\s\S]*?<\/nav>/)![0]).replace(/\s*›\s*/g, " › ");
-  it("session page names the home page goal above its title, as breadcrumbs (2026-11-07)", () => {
+  it("Session Card names the goal from Goals home above its title, as breadcrumbs (2026-11-07)", () => {
     const page = html("s/warm-hands/index.html");
     const crumbs = page.match(/<nav aria-label="Breadcrumb"[\s\S]*?<\/nav>/)![0];
     expect(crumbs).toMatch(/href="\/"[^>]*>Goals<\/a>/);
@@ -242,7 +242,7 @@ describe("built site", () => {
     expect(page).not.toContain("data-back");
   });
 
-  it("shot and drill pages show the way back as breadcrumbs", () => {
+  it("Shot overviews and Drill Cards show the way back as breadcrumbs", () => {
     expect(crumbText(html("shots/dink/index.html"))).toBe("Shots › Dink");
     const drill = html("drill/901/index.html").match(/<nav aria-label="Breadcrumb"[\s\S]*?<\/nav>/)![0];
     expect(crumbText(html("drill/901/index.html"))).toBe("Shots › Dink › Cross-court dink");
@@ -250,7 +250,7 @@ describe("built site", () => {
     expect(crumbText(html("drill/902/index.html"))).toBe("Shots › Dink"); // no variant
   });
 
-  it("four-on-court warning appears exactly once per session page, before the first stage", () => {
+  it("four-on-court warning appears exactly once per Session Card, before the first stage", () => {
     for (const s of ["warm-hands", "steady-lobs"]) {
       const page = html(`s/${s}/index.html`);
       expect(page.match(/data-four-on-court/g)).toHaveLength(1);
@@ -370,7 +370,7 @@ describe("built site", () => {
     }
   });
 
-  it("session pages carry exactly four inline scripts: own-visit opt-out, analytics, speed insights and the video player", () => {
+  it("Session Cards carry exactly four inline scripts: own-visit opt-out, analytics, speed insights and the video player", () => {
     // Deliberately widened 2026-11-04 (video in the card): one inline video script, no <script src>, and the only
     // host it may load is youtube-nocookie.com/embed, and only after a tap. 2026-11-05: plus the opt-out check.
     // 2026-11-09: plus the Speed Insights script.
@@ -423,7 +423,7 @@ describe("built site", () => {
     // Closing row: 3 columns with a next session, 2 without.
     expect(cls(page, "div data-closing")).toEqual(expect.arrayContaining(["lg:grid", "lg:grid-cols-3"]));
     expect(cls(html("s/steady-lobs/index.html"), "div data-closing")).toEqual(expect.arrayContaining(["lg:grid", "lg:grid-cols-2"]));
-    // Start page grid; every page shares the lg frame, text pages keep a 600 px measure.
+    // Goals home grid; every page shares the lg frame, text pages keep a 600 px measure.
     expect(html("index.html")).toMatch(/<ul class="[^"]*tablet:grid tablet:grid-cols-2[^"]*xl:grid-cols-4/);
     for (const f of ["index.html", "s/warm-hands/index.html", "about/index.html", "imprint/index.html"]) {
       expect(html(f)).toMatch(/class="[^"]*max-w-\[430px\][^"]*tablet:max-w-\[720px\] lg:max-w-\[1120px\] lg:px-8/);

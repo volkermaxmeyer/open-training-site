@@ -25,7 +25,7 @@ export function shotLabel(shot: string): string {
 }
 
 /**
- * One sentence on a shot page above the drill list (wording pass 1.040, Volker 2026-11-12). Serve and Return have none
+ * One sentence on a Shot overview above the drill list (wording pass 1.040, Volker 2026-11-12). Serve and Return have none
  * since 2026-11-13: they explained basics a player around 4.0 knows.
  */
 export const SHOT_EXPLAINERS: Partial<Record<Shot, string>> = {

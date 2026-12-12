@@ -33,7 +33,7 @@ export function sessionsOfDrills(by: Map<number, SessionStage[]>, ns: string[]):
 }
 
 /**
- * Start page card text: the goal label as the title. When a goal has more than one session, each card also names its
+ * Goals home card text: the goal label as the title. When a goal has more than one session, each card also names its
  * session, so two cards for one goal never read the same.
  */
 export function cardText(s: SessionLike, all: SessionLike[]): { title: string; session?: string } {
@@ -43,7 +43,7 @@ export function cardText(s: SessionLike, all: SessionLike[]): { title: string; s
 }
 
 /**
- * "Ready for points?" on a drill page (Shots area, 2026-11-07): the session the drill is a stage of (by goal order when
+ * "Ready for points?" on a Drill Card (Shots area, 2026-11-07): the session the drill is a stage of (by goal order when
  * several), else the one session of the one goal that reaches the drill. Several goals or several sessions of that goal:
  * no pointer, rather than a guess (the vault reserves an override field for that case).
  */

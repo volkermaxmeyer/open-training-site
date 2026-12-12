@@ -24,7 +24,7 @@ import VideoPlayerScript from "../../components/VideoPlayerScript.astro";
 ---
 
 <Base wide title={`${session.title} | ${site.name}`} description={session.aim} ogDescription={`${session.duration} min · ${playersFit(session.stages.map((s) => s.drill.players))} · ${site.level} · free, no login`}>
-  {/* Breadcrumbs (2026-11-07): Goals, then the goal the player tapped on the home page, so its label and the session
+  {/* Breadcrumbs (2026-11-07): Goals, then the goal the player tapped on Goals home, so its label and the session
       title read as one thing. They replace the back link and the goal label. */}
   <Breadcrumbs items={[{ label: "Goals", href: "/" }, ...(session.goal ? [{ label: session.goal.label }] : [])]} />
   <h1 class="mt-1 font-display text-[44px] leading-none font-bold tracking-[-0.02em] text-balance tablet:text-[60px]">{session.title}</h1>

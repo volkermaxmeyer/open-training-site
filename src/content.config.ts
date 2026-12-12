@@ -11,7 +11,7 @@ const sessions = defineCollection({
   schema: Session,
 });
 
-// Released player cards for the Shots area (2026-11-07), one file per drill, written by scripts/publish.ts.
+// Released Drill Cards for the Shots area (2026-11-07), one file per drill, written by scripts/publish.ts.
 const drills = defineCollection({
   loader: glob({
     pattern: "**/*.json",

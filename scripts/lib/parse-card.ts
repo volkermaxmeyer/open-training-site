@@ -23,7 +23,7 @@ export function goalsOfDrill(fm: Record<string, unknown>, goals: GoalFilter[]): 
 }
 
 /**
- * The released player card of a drill (Shots area, 2026-11-07). A card counts only on a live drill with
+ * The released Drill Card of a drill (Shots area, 2026-11-07). A card counts only on a live drill with
  * `isolation: true` and a `card-checked-by`; anything else returns null. A released card that breaks the format
  * stops the publish, like a broken session. Format and rules: vault system/datenmodell.md, "Player card".
  */

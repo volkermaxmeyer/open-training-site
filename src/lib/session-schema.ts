@@ -41,7 +41,7 @@ export const Session = z
   })
   .strict();
 
-/** A released player card of an isolation drill, one file per drill in src/content/drills (Shots area, 2026-11-07). */
+/** A released Drill Card of an isolation drill, one file per drill in src/content/drills (Shots area, 2026-11-07). */
 export const DrillPage = z
   .object({
     id: z.string().regex(/^\d+$/),

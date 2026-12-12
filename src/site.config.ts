@@ -21,8 +21,8 @@ export function playersLabel(players: "2" | "3" | "4" | "Wall"): string {
 }
 
 /**
- * Start page chips: the minimum ("2+ players" / "Wall") and one entry per drill that needs something else.
- * The start page says "Drill 3 needs 4 players" (1.040); the one-line form keeps "needs 4" so it still fits beside
+ * Goals home chips: the minimum ("2+ players" / "Wall") and one entry per drill that needs something else.
+ * Goals home says "Drill 3 needs 4 players" (1.040); the one-line form keeps "needs 4" so it still fits beside
  * "30 min" in the session head at 360 px (Volker 2026-11-12).
  */
 export function playersFitParts(players: ("2" | "3" | "4" | "Wall")[], short = false): { base: string; extras: string[] } {

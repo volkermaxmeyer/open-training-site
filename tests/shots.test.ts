@@ -129,7 +129,7 @@ describe("shots helpers", () => {
   });
 });
 
-describe("publish with player cards", () => {
+describe("publish with Drill Cards", () => {
   const fixture = join(__dirname, "fixtures/vault");
 
   it("writes one tracked file per released card and refuses to drop it silently", async () => {

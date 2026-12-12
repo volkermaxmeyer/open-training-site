@@ -61,13 +61,13 @@ describe("publish", () => {
     writeFileSync(join(root, "src/data/overview.json"), JSON.stringify({ totals }));
   };
 
-  it("stays quiet when the Overview totals match the vault", async () => {
+  it("stays quiet when Under the hood totals match the vault", async () => {
     overview({ drills: 4, tested: 1, themes: 13 });
     const r = await publish(opts());
     expect(r.warnings.filter((w) => w.startsWith("Overview"))).toEqual([]);
   });
 
-  it("warns when a drill was tested since the Overview snapshot", async () => {
+  it("warns when a drill was tested since the Under the hood snapshot", async () => {
     overview({ drills: 4, tested: 0 });
     const r = await publish(opts());
     expect(r.warnings.filter((w) => w.startsWith("Overview"))).toEqual([

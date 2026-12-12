@@ -52,14 +52,14 @@ Deviations from Y2K, each for the 7:1 rule or a site constraint:
 
 ## Type
 
-- **Headings, labels, buttons, card numbers:** Poppins 600/700 (`--font-head`); the numbers on drill and Stages, in the jump bar and the drill counts on the shot tiles moved from Crimson Text to Poppins 700, calmer (Volker, 2026-12-11). **Display** (page titles): Crimson Text
+- **Headings, labels, buttons, card numbers:** Poppins 600/700 (`--font-head`); the numbers on Drill Cards and Stages, in the jump bar and the drill counts on the shot tiles moved from Crimson Text to Poppins 700, calmer (Volker, 2026-12-11). **Display** (page titles): Crimson Text
   700 (`--font-display`). Both OFL, latin subset only, bundled from Fontsource into the site's
   own assets (~41 KB woff2 in total).
 - **Body:** the system font (`--font-sans`). Chosen over Poppins on a phone: Poppins is wide and the rules are long;
   the narrower system font shortens each card and leaves room for clearer gaps between rules.
 - **Sizes:** base 18 px · stage title 26 px · session title 44 px · stage number 64 px · labels 14 px uppercase,
-  letter-spaced. Above the session title, the home page goal as such a label (2026-11-07), so the two names read as one.
-- **Overview** (`/overview/`, labelled **"Under the hood"** in footer, breadcrumb, About link and heading since 1.043; the address stays; a dense page for iPad and desktop): nothing below 14 px; from tablet width 18 px base and
+  letter-spaced. Above the session title, the goal from Goals home as such a label (2026-11-07), so the two names read as one.
+- **Under the hood** (`/overview/`, the page of the interface called "Overview" until 2026-12-12; labelled **"Under the hood"** in footer, breadcrumb, About link and heading since 1.043; the address stays; a dense page for iPad and desktop): nothing below 14 px; from tablet width 18 px base and
   16 px for running text, uppercase labels stay 14 px. Drill names are plain lines; only links carry border and shadow.
   When tab: six phase tiles (1.047), then "Which shot, where": three places (Baseline, Transition, Kitchen line) with one row per category, all bars on one scale, shot drills (`--color-go`) before "Footwork & positioning" (`--color-stage-3`), 2 px ink after each part; not expandable. Phone: name and count above a full-width bar. From 700 px: name · bar · count. Where a row mixes shots, a line under the bar lists them. A sum line links to Games for the 4 full-point drills.
 
@@ -76,7 +76,7 @@ Deviations from Y2K, each for the 7:1 rule or a site constraint:
   state (see critique round 2). Each Stage has `scroll-margin` so the bar does not cover it.
 - **Chips:** 14 px Poppins 600, 2 px `--color-ink` border, optional person icon. Plain on `--color-card` (duration), `--color-chip`
   (player counts), `--color-warn` (a drill that needs more people than the first one).
-- **Stage card:** number block (stage colour, Poppins 700) beside the title and, under it, two chips: the duration
+- **Stage:** number block (stage colour, Poppins 700) beside the title and, under it, two chips: the duration
   ("10 min", session duration ÷ 3) and the players ("2 players", or "Needs 4 players" in warn when it asks for more than
   the first drill). No "Stage N" label: the number block and the jump bar carry it. Then the **video first**: the in-card
   player surface (see "Video in the card"); only a drill without an end time falls back to the black "▶ Watch the drill"
@@ -91,13 +91,13 @@ Deviations from Y2K, each for the 7:1 rule or a site constraint:
   2026-11-04).
 - **Badges:** none. The session badge under the title and the per-drill "New — tell us how it went" badge were both
   removed on 2026-11-04 (Volker). The `isNew` field was removed from the data the same day.
-- **Thumbs** (Volker, 2026-12-08; replace the button "Tell us how it went"): after the last card "How did it go?" with two
+- **Thumbs** (Volker, 2026-12-08; replace the button "Tell us how it went"): after the last Stage "How did it go?" with two
   equal links, 👍 Worked on `--color-go` and 👎 Didn't on `--color-warn`, with the card border and shadow. Each opens its own
   thanks page (`/s/<slug>/worked/`, `/didnt/`, noindex), so a tap counts as a page view without any script; the page asks
   one question and offers "Leave a comment" (Tally, new tab). Deliberately no reasons and no tips. Below the thumbs, when the next
   session is published, a card-style link "Got another 30 min? Next: …" naming the next session's goal, not its title
   (1.040: the title meant nothing to a new player; goal + title took three lines at 360 px).
-- **Start page:** the goal question as the display heading, then one card-style button per goal: the goal label large, a
+- **Goals home:** the goal question as the display heading, then one card-style button per goal: the goal label large, a
   chevron on the right, and chips under the label: the minimum ("2+ players" or "Wall") and one warn chip per drill that
   needs more ("Drill 3 needs 4 players", since 1.040). No duration chip: every session is 30 min. All cards share one height (room for a
   two-line label and one chip row), content centred, so the list reads as an even grid. Since 2026-12-08 the goals follow the course of a rally
@@ -125,18 +125,18 @@ Deviations from Y2K, each for the 7:1 rule or a site constraint:
   `aria-hidden`.
 - **Small fixes:** the "+"/"–" of summaries is not read aloud; the three woff2 files are preloaded; the "new" badge has
   6.75 px vertical padding; titles use `text-wrap: balance`; goal cards are taller below 360 px so they stay equal.
-- **Session page order (Volker, the same evening):** back link, title, the chips, then the sticky jump tabs, then the
-  rule line and the cards. The title comes first, so the page opens on what the session is.
+- **Session Card order (Volker, the same evening):** back link, title, the chips, then the sticky jump tabs, then the
+  rule line and the Stages. The title comes first, so the page opens on what the session is.
 - **Layout pass (2026-11-04):** the Session Card reads in three groups. (1) Title and one chip row, tight: the players chip
   keeps the short wording ("2+ players · Drill 3 needs 4"), so it fits beside "30 min"; with "4 players" it no longer
   did at 360 px (checked 1.040), so only Goals home says "players". (2) Jump tabs, 56 px high
-  with the number and "DRILL" on one line, and the rule line tight under them as one band. (3) The drill cards, after a
+  with the number and "DRILL" on one line, and the rule line tight under them as one band. (3) The Stages, after a
   clear break. In the watch button, "at 3:54" never wraps on its own.
 - **Wide screens (Volker, 2026-11-07):** for the moment of preparing at home on a laptop or iPad and sending the link on.
   Picked from a switchable preview (Goals home "B", session "B", closing "2"). Below 700 px nothing changes: the
   phone on court is measured element by element against the version before. From 700 px (`tablet:`, so an iPad mini held
   upright counts): the column is 720 px, headings 60 px, the goals a 2-column grid. From 1024 px (`lg:`), on the start
-  page and sessions only (`Base` prop `wide`): up to 1120 px, goals still in 2 columns and in 4 from 1280 px (`xl:`, since 2026-12-08: the groups hold 4, 4 and 2 goals, so 3 columns left single cards), and in each drill card the video fills
+  page and sessions only (`Base` prop `wide`): up to 1120 px, goals still in 2 columns and in 4 from 1280 px (`xl:`, since 2026-12-08: the groups hold 4, 4 and 2 goals, so 3 columns left single cards), and in each Stage the video fills
   the left column at 16:9, before and after play (a stretched dark box left a black band under the YouTube frame), with
   the text on the right. Replay is a bar on the video's bottom edge, inside the player box, so it stays on the video
   however long the text column gets (Volker, after testing on the iPad). The closing becomes one row under a rule: finish, thumbs,
@@ -184,9 +184,9 @@ Deviations from Y2K, each for the 7:1 rule or a site constraint:
 
 - **Two tabs at the top** (`HomeTabs.astro`, Volker 2026-11-07, variant "R2 wide" after nine previews): a slim pill "Goals | Shots" is the first thing on the page (no kicker line): full width on the phone, 360 px from tablet width, 56 px high, 19 px labels, the active tab ink with white text, a hard 5 px shadow like the cards. Under the big question one line says what the tab offers and the group size, "One goal, three drills, 30 minutes, for 2+ players" / "One shot, from calm to full pace, for 2+ players" (one line instead of two). Goals = `/`, Shots = `/shots/`: two pages with the same bar, no JavaScript.
 - **Shots tab:** "Which shot do you want to practise?" and one tile per shot (12 since 1.045: Special shots in, Footwork and Counter & block out; order from `src/lib/shots.ts`): shot name and the number of released drills. Every tile opens its Shot overview, also with one drill (1.040; the Shot overview is where the shot is explained). A shot with no released card is a **"Coming soon" tile** (none since 1.045): dashed ink border, page background, no shadow, no chevron, ink text, not a link. It is greyed out by form, not by colour, so every text keeps 7:1 (opacity or `--color-ink-soft` on paper would break it).
-- **Shot page** `/shots/<shot>/`: one sentence that explains the shot (`SHOT_EXPLAINERS` in `src/lib/shots.ts`, 1.040) and nothing else (1.041: "Each drill repeats this one shot…" removed, one sentence only, Volker 2026-11-12), then the drills as list cards like Goals home, the variant as a plain chip; a drill without a variant shows the shot name, so every card carries one (2026-12-11). Serve and Return show no sentence (1.045: basics a 4.0 player knows; `SHOT_EXPLAINERS` is partial). The Volley page groups its drills under the headings Attack · Defend · Basics from the card's `role` (`volley-role` in the vault); an empty heading is hidden (1.045).
+- **Shot overview** `/shots/<shot>/`: one sentence that explains the shot (`SHOT_EXPLAINERS` in `src/lib/shots.ts`, 1.040) and nothing else (1.041: "Each drill repeats this one shot…" removed, one sentence only, Volker 2026-11-12), then the drills as list cards like Goals home, the variant as a plain chip; a drill without a variant shows the shot name, so every card carries one (2026-12-11). Serve and Return show no sentence (1.045: basics a 4.0 player knows; `SHOT_EXPLAINERS` is partial). The Volley page groups its drills under the headings Attack · Defend · Basics from the card's `role` (`volley-role` in the vault); an empty heading is hidden (1.045).
 - **Drill Card** `/drill/<number>/`: the card drawn like a Stage (`DrillCard.astro`): the number block shows the drill number on `--color-stage-1`, in Poppins 700 (three-digit numbers checked at 360 px on 2026-12-11: no title wraps to an extra line), no minutes chip (not part of a timed session), then "Ready for points?" to a session. Page title "<card title> · <variant, else shot> | Open Training", so a shared link names the shot in its preview (2026-12-11). The in-card video player is shared with Session Cards (`VideoPlayerScript.astro`).
 - **A drill without an end time** (session stage or Drill Card, 2026-11-07): the plain YouTube link is drawn in the same 16:9 ink block as the in-card player (circle icon, "Watch the drill", channel and time), so the card never shows a gap under a short bar.
 - **Drill Card closing row** (Volker 2026-11-07): like a Session Card, three equal fields from lg: the ball with "Good reps. Swap roles and go again.", a green box "Wish for a drill? Mail me" (a mail to the project address with a subject naming the drill; no feedback form on Drill Cards, no address on the button; under it a small line "or write to …" with the address to copy, because a mail link does nothing where no mail app is set up), and "Ready for points?" to a session. On lg the green box breaks after the question mark.
-- **Breadcrumbs** (`Breadcrumbs.astro`, Volker 2026-11-07, style 1 of three previews): on session, shot and Drill Cards one line in the label type (14 px, uppercase, letter-spaced) replaces the old back link and the label above the title: "Goals › <goal>", "Shots › <shot>", "Shots › <shot> › <variant>". Links underlined and at least 44 px high, the last level plain; the separator ends a line, so a wrapped line starts with a level. The page title is not repeated in the crumbs. The footer pages (About, Overview, Imprint, Privacy, Not me) show "Home › <page>" (Volker 2026-11-08, variant 2 of three previews): "← All goals" was wrong for visitors from Shots. Here the page name is the last crumb, because "Home" alone would not read as a path. "Home" leads to Goals home, which opens on Goals.
+- **Breadcrumbs** (`Breadcrumbs.astro`, Volker 2026-11-07, style 1 of three previews): on Session Cards, Shot overviews and Drill Cards one line in the label type (14 px, uppercase, letter-spaced) replaces the old back link and the label above the title: "Goals › <goal>", "Shots › <shot>", "Shots › <shot> › <variant>". Links underlined and at least 44 px high, the last level plain; the separator ends a line, so a wrapped line starts with a level. The page title is not repeated in the crumbs. The footer pages (About, Overview, Imprint, Privacy, Not me) show "Home › <page>" (Volker 2026-11-08, variant 2 of three previews): "← All goals" was wrong for visitors from Shots. Here the page name is the last crumb, because "Home" alone would not read as a path. "Home" leads to Goals home, which opens on Goals.
 - **Target group signal (2026-11-11):** the Goals and Shots lines read "… [Advanced (around 4.0+)] [2+ players]" (no "For" since 1.045; at 360 px the two chips wrap onto two lines): a `plain` level chip (`data-level`, text from `site.level`) before the players chip. The same text closes the link preview of every session (`og:description` "30 min · players · level · free, no login"); `og:title`, `og:url` (from `site` in `astro.config.mjs`), `og:type` and `og:site_name` sit in `Base.astro`. No preview image yet.

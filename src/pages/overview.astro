@@ -1,5 +1,5 @@
 ---
-// Training System Overview (2026-11-07): the dashboard from the vault's dashboard/ folder, brought onto the site
+// Under the hood (Training System Overview, 2026-11-07): the dashboard from the vault's dashboard/ folder, brought onto the site
 // without changes to its content. Everything is rendered here at build time from src/data/overview.json (computed by the vault's
 // app/tooling/count-overview.py since 1.046, its date shown on the page); the script below only switches tabs and filters games. Without JavaScript all
 // four panels show one under the other and the tab links jump to them.
@@ -17,7 +17,7 @@ type Shot = { name: string; drills: number; cues?: number; plays?: number; examp
 // several sessions (data architecture review 2026-11-07), so each one gets its own row.
 const bySession = sessionsByDrill((await getCollection("sessions")).map((s) => s.data));
 const sessionsOf = (ns: string[]) => sessionsOfDrills(bySession, ns);
-// The vault says "Specialty shots"; the home page goal says "Special shots". Show the home page's word here too.
+// The vault says "Specialty shots"; the goal from Goals home says "Special shots". Show the word on Goals home here too.
 const shotName = (n: string) => (n === "Specialty shots" ? "Special shots" : n);
 const num = (n: number, w: string) => `${n} ${w}${n === 1 ? "" : "s"}`;
 const asOf = new Date(D.as_of + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });

@@ -6,8 +6,8 @@ https://open-training-site.vercel.app/
 A free, non-commercial side project, built in my spare time by Volker Max Meyer, a product manager and service designer in Berlin, with Claude Code.
 
 <p>
-  <img src="docs/screenshot-start.png" width="260" alt="Start page: the group picks what it wants to get better at">
-  <img src="docs/screenshot-session.png" width="260" alt="Session page: three drills, the video plays inside the card">
+  <img src="docs/screenshot-start.png" width="260" alt="Goals home: the group picks what it wants to get better at">
+  <img src="docs/screenshot-session.png" width="260" alt="Session Card: three drills, the video plays inside the card">
 </p>
 
 ## The problem
@@ -16,7 +16,7 @@ I coach the advanced group in my pickleball club. I play along on one court, and
 
 ## What it does
 
-Goals home (the start page) asks what the group wants to get better at and offers ten goals, such as "Win the dink battle". Each goal opens a 30-minute session of three drills. A drill card shows one sentence, the part of a coach's video that demonstrates the drill (it plays inside the card after a tap), the rules, how to make it easier or harder, and what good looks like. A short form at the end asks whether the session worked without anyone explaining it.
+Goals home, the first page, asks what the group wants to get better at and offers ten goals, such as "Win the dink battle". Each goal opens a 30-minute session of three drills. Each of the three Stages shows one sentence, the part of a coach's video that demonstrates the drill (it plays inside the card after a tap), the rules, how to make it easier or harder, and what good looks like. At the end two thumbs ask whether the session worked without anyone explaining it.
 
 ## Where it comes from
 
@@ -25,9 +25,9 @@ This site is one of three interfaces on a private training system I built for my
 ```text
                   ┌──────────────── private ────────────────┐
  YouTube videos   │ Base: skill ladders, drills, weekly     │──▶ Coach: plan a session, plus
- + research on    │ themes, session frame, tactical and     │    a card for the co-coach
+ + research on    │ themes, session frame, tactical and     │    a Coach Card for the co-coach
  teaching tactics │ mental cues, strategy playbook          │──▶ Open Training (this repo)
-                  │                                         │──▶ Overview: what the base
+                  │                                         │──▶ Under the hood: what the base
                   │ Quality loop: guard scripts, feedback   │    contains, on one page
                   │ after every session                     │
                   └─────────────────────────────────────────┘

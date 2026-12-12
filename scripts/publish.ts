@@ -38,7 +38,7 @@ function readManifest(path: string): Manifest {
 }
 
 /**
- * The Overview (src/data/overview.json) is a hand-kept snapshot. Compare the three totals that can be read reliably from
+ * Under the hood (src/data/overview.json) is a hand-kept snapshot. Compare the three totals that can be read reliably from
  * the vault and say which ones moved: live drills (status not archived), drills tested on court (tested + favorite,
  * as system/feedback-loop.md counts "drills that held up") and themes (weekly_themes in the schema block). Cues and
  * plans are prose lines and are left out on purpose. No overview file, no comparison (data architecture review 2026-11-07).
@@ -116,7 +116,7 @@ export async function publish(opts: PublishOptions): Promise<PublishResult> {
   const drills = new Map<string, string>(
     readdirSync(drillDir).filter((f) => f.endsWith(".md")).map((f) => [f.slice(0, -3), readFileSync(join(drillDir, f), "utf8")]),
   );
-  // A drill's number is its id on the site and in the Overview, so two files with one number must stop the run
+  // A drill's number is its id on the site and in Under the hood, so two files with one number must stop the run
   // ("08" and "8" count as the same; data architecture review 2026-11-07).
   const byNumber = new Map<number, string>();
   for (const name of [...drills.keys()].filter((n) => /^\d+-/.test(n)).sort()) {
@@ -146,7 +146,7 @@ export async function publish(opts: PublishOptions): Promise<PublishResult> {
     if (next) nextOf.set(session.slug, next);
   }
 
-  // Released player cards (Shots area, 2026-11-07): one file per drill, src/content/drills/<number>.json.
+  // Released Drill Cards (Shots area, 2026-11-07): one file per drill, src/content/drills/<number>.json.
   const goalFilters = readGoalFilters(opts.vaultDir);
   const cards = new Map<string, DrillPage>();
   for (const [name, text] of [...drills].filter(([n]) => /^\d+-/.test(n)).sort()) {
@@ -298,7 +298,7 @@ async function main(): Promise<number> {
     const guard = runGuard(repoRoot);
     for (const f of guard.findings) console.error(`${f.file}:${f.line} ${f.rule}`);
     if (!guard.ok) return false;
-    // The tests check the new content too (e.g. the Overview's session count); a red run stops the release
+    // The tests check the new content too (e.g. Under the hood's session count); a red run stops the release
     // before anything is committed (data architecture review 2026-11-07).
     const tests = spawnSync("npm", ["test", "--silent"], { cwd: repoRoot, stdio: "inherit" });
     if (tests.status !== 0) console.error("tests failed: fix them, then run publish:site again");
