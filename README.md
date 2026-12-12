@@ -16,7 +16,7 @@ I coach the advanced group in my pickleball club. I play along on one court, and
 
 ## What it does
 
-The start page asks what the group wants to get better at and offers ten goals, such as "Win the dink battle". Each goal opens a 30-minute session of three drills. A drill card shows one sentence, the part of a coach's video that demonstrates the drill (it plays inside the card after a tap), the rules, how to make it easier or harder, and what good looks like. A short form at the end asks whether the session worked without anyone explaining it.
+Goals home (the start page) asks what the group wants to get better at and offers ten goals, such as "Win the dink battle". Each goal opens a 30-minute session of three drills. A drill card shows one sentence, the part of a coach's video that demonstrates the drill (it plays inside the card after a tap), the rules, how to make it easier or harder, and what good looks like. A short form at the end asks whether the session worked without anyone explaining it.
 
 ## Where it comes from
 
