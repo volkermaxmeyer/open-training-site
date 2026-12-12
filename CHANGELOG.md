@@ -2,6 +2,7 @@
 
 One line per site version, newest first. The version goes up by 0.001 with every push to main (see README, "Version").
 
+- 1.074 · 2026-12-12 · README for recruiters: shorter, tech part in docs/how-it-works.md, three new screenshots incl. Drill Card, What I learned, 30 channels in Credits; PRD snapshot removed
 - 1.073 · 2026-12-12 · README: facts brought up to date (122 drills, 167 tests, go-on rule), content licence named, club details neutral; PRD snapshot names the old page names
 - 1.072 · 2026-12-12 · Search engines: sitemap, robots.txt (AI search yes, AI training no), one canonical address per page
 - 1.071 · 2026-12-12 · Preview image for shared links: one image (ball, Court Cards, three stage colours) on every page
