@@ -375,7 +375,8 @@ describe("built site", () => {
       const src = readFileSync(f, "utf8");
       const tags = [
         ...(src.match(/<script[^>]*src=["'][^"']+["']/gi) ?? []),
-        ...(src.match(/<link[^>]*href=["'][^"']+["']/gi) ?? []),
+        // A canonical to our own address loads nothing, so it is the one link allowed to carry a host (2026-12-12).
+        ...(src.match(/<link[^>]*href=["'][^"']+["']/gi) ?? []).filter((t) => !t.startsWith('<link rel="canonical" href="https://courtcards.org/')),
         ...(src.match(/<img[^>]*src=["'][^"']+["']/gi) ?? []),
         ...(src.match(/<iframe/gi) ?? []),
         ...(src.match(/@import\s+[^;]+/gi) ?? []),
@@ -504,5 +505,34 @@ describe("built site", () => {
   it("version.txt exists", () => {
     expect(existsSync(join(out, "version.txt"))).toBe(true);
     expect(html("version.txt").trim().length).toBeGreaterThan(0);
+  });
+});
+
+describe("search engines (2026-12-12)", () => {
+  const pagesList = () => walk(out).filter((p) => p.endsWith(".html")).map((p) => p.slice(out.length + 1));
+  const urlOf = (p: string) => `https://courtcards.org/${p.replace(/index\.html$/, "")}`;
+  const indexable = () => pagesList().filter((p) => !html(p).includes('<meta name="robots" content="noindex"') && !p.startsWith("404"));
+
+  it("sitemap lists exactly the pages without noindex", () => {
+    expect(html("sitemap-index.xml")).toContain("https://courtcards.org/sitemap-0.xml");
+    const listed = [...html("sitemap-0.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]).sort();
+    expect(listed).toEqual(indexable().map(urlOf).sort());
+  });
+
+  it("every indexable page has one canonical on courtcards.org, noindex pages none", () => {
+    const ok = indexable();
+    for (const p of pagesList()) {
+      const tags = html(p).match(/<link rel="canonical"[^>]*>/g) ?? [];
+      if (ok.includes(p)) expect(tags, p).toEqual([`<link rel="canonical" href="${urlOf(p)}">`]);
+      else expect(tags, p).toEqual([]);
+    }
+  });
+
+  it("robots.txt allows search, blocks training crawlers, points to the sitemap", () => {
+    const robots = html("robots.txt");
+    expect(robots).toMatch(/User-agent: \*\nAllow: \//);
+    for (const bot of ["GPTBot", "ClaudeBot", "Google-Extended", "CCBot"]) expect(robots).toContain(`User-agent: ${bot}\n`);
+    for (const bot of ["OAI-SearchBot", "Claude-SearchBot", "PerplexityBot", "Googlebot", "bingbot"]) expect(robots).not.toContain(bot);
+    expect(robots).toContain("Sitemap: https://courtcards.org/sitemap-index.xml");
   });
 });

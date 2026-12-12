@@ -34,6 +34,8 @@ const fonts = [poppins600, poppins700, crimson700];
     <meta name="generator" content={Astro.generator} />
     {description && <meta name="description" content={description} />}
     {noindex && <meta name="robots" content="noindex" />}
+    {/* One address per page for search engines, also when the page is reached via the old vercel.app host (2026-12-12). */}
+    {!noindex && ogUrl && <link rel="canonical" href={ogUrl} />}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={title} />

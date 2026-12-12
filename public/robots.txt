@@ -1,0 +1,14 @@
+# Court Cards: search engines and AI search may read every page; AI training crawlers may not (Volker, 2026-12-12).
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://courtcards.org/sitemap-index.xml
