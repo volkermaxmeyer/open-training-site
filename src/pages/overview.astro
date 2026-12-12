@@ -61,7 +61,7 @@ const startTag = (g: Game) => (/\bserve\b/.test(g.start) ? "serve" : /\b(feed|fe
   <div class="ov">
     <header class="head">
       <h1>Under the hood</h1>
-      <p class="intro">The Training System Overview, as of <span data-as-of>{asOf}</span>.</p>
+      <p class="intro">Everything the training system contains, as of <span data-as-of>{asOf}</span>.</p>
       <div class="tiles">
         {tiles.map(([c, n, l, d, x]) => (
           <div class={`tile ${c}`} data-tile={l}><b>{n}</b><span>{l}</span><small>{d}</small>{x && <small class="x">{x}</small>}</div>
