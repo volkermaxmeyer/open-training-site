@@ -13,7 +13,7 @@ import { runGuard } from "./guard";
 import { CHANGELOG_FILE, VERSION_FILE, release } from "./lib/version";
 import type { DrillPage, Session } from "../src/lib/session-schema";
 
-export const LIVE_URL = "https://open-training-site.vercel.app";
+export const LIVE_URL = "https://courtcards.org";
 const SLUG = /^[a-z0-9][a-z0-9-]*$/;
 
 export type PublishOptions = {

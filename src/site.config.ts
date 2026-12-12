@@ -1,5 +1,5 @@
 export const site = {
-  name: "Open Training",
+  name: "Court Cards",
   tallyFormUrl: process.env.TALLY_FORM_URL ?? "https://tally.so/r/jeyz1Q",
   contactEmail: "pickleballinberlin@gmail.com",
   imprint: {
@@ -7,7 +7,7 @@ export const site = {
     address: ["c/o BTV Olympia e.V., Abt. Pickleball", "Paul-Heyse-Str. 25", "10407 Berlin, Germany"],
   },
   goalQuestion: "What do you want to improve?",
-  /** Who Open Training is for (decision-log 2026-11-11): one wording for the level chip and the link preview. */
+  /** Who Court Cards is for (decision-log 2026-11-11): one wording for the level chip and the link preview. */
   level: "Advanced (around 4.0+)",
   fourOnCourt: {
     text: "Four on one court?",

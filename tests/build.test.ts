@@ -57,8 +57,8 @@ describe("shots area (2026-11-07)", () => {
       const page = readFileSync(f, "utf8");
       expect(chip(page, "data-level"), f).toEqual(["Advanced (around 4.0+)"]);
       expect(page, f).toMatch(/<meta property="og:description" content="\d+ min · [^"]*Advanced \(around 4\.0\+\) · free, no login"/);
-      expect(page, f).toMatch(/<meta property="og:url" content="https:\/\/open-training-site\.vercel\.app\/s\/[^"]+\/"/);
-      expect(page, f).toMatch(/<meta property="og:title" content="[^"]+ \| Open Training"/);
+      expect(page, f).toMatch(/<meta property="og:url" content="https:\/\/courtcards\.org\/s\/[^"]+\/"/);
+      expect(page, f).toMatch(/<meta property="og:title" content="[^"]+ \| Court Cards"/);
     }
     expect(index).not.toContain("Good training, no coach</p>"); // the kicker went (Volker 2026-11-07, R2)
   });
@@ -122,8 +122,8 @@ describe("shots area (2026-11-07)", () => {
     const page = html("drill/901/index.html");
     expect(page).toContain("data-drill-card");
     expect(text(page)).toContain("Tap It Soft");
-    expect(page).toContain("<title>Tap It Soft · Cross-court dink | Open Training</title>"); // name in link previews (2026-12-11)
-    expect(html("drill/902/index.html")).toMatch(/<title>[^<]* · Dink \| Open Training<\/title>/); // no variant: the shot
+    expect(page).toContain("<title>Tap It Soft · Cross-court dink | Court Cards</title>"); // name in link previews (2026-12-11)
+    expect(html("drill/902/index.html")).toMatch(/<title>[^<]* · Dink \| Court Cards<\/title>/); // no variant: the shot
     expect(page).toContain('data-id="AAAAAAA9011"'); // in-card player
     expect(page).toMatch(/data-session-pointer href="\/s\/warm-hands\/"/);
     expect(html("drill/902/index.html")).toMatch(/data-session-pointer href="\/s\/warm-hands\/"/); // a stage of a session wins over its goal

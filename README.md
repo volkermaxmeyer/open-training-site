@@ -1,7 +1,7 @@
-# Open Training
+# Court Cards
 
 Pickleball sessions a group of advanced players (around 4.0 and up) can run without a coach, one phone page per session:
-https://open-training-site.vercel.app/
+https://courtcards.org/
 
 A free, non-commercial side project, built in my spare time by Volker Max Meyer, a product manager and service designer in Berlin, with Claude Code.
 
@@ -26,7 +26,7 @@ This site is one of three interfaces on a private training system I built for my
                   ┌──────────────── private ────────────────┐
  YouTube videos   │ Base: skill ladders, drills, weekly     │──▶ Coach: plan a session, plus
  + research on    │ themes, session frame, tactical and     │    a Coach Card for the co-coach
- teaching tactics │ mental cues, strategy playbook          │──▶ Open Training (this repo)
+ teaching tactics │ mental cues, strategy playbook          │──▶ Court Cards (this repo)  
                   │                                         │──▶ Under the hood: what the base
                   │ Quality loop: guard scripts, feedback   │    contains, on one page
                   │ after every session                     │
