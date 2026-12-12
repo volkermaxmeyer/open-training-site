@@ -353,6 +353,22 @@ describe("built site", () => {
     expect(html("index.html")).not.toContain("noindex");
   });
 
+  it("every page points to the one preview image, and it exists (2026-12-12)", () => {
+    expect(existsSync(join(out, "og.png"))).toBe(true);
+    const size = statSync(join(out, "og.png")).size;
+    expect(size).toBeLessThan(300_000); // WhatsApp drops large preview images
+    const pages = walk(out).filter((f) => f.endsWith(".html"));
+    expect(pages.length).toBeGreaterThan(5);
+    for (const f of pages) {
+      const page = readFileSync(f, "utf8");
+      if (!page.includes("<head>")) continue; // redirect stubs
+      expect(page, f).toContain('<meta property="og:image" content="https://courtcards.org/og.png"');
+      expect(page, f).toContain('<meta property="og:image:width" content="1200"');
+      expect(page, f).toContain('<meta property="og:image:height" content="630"');
+      expect(page, f).toContain('<meta name="twitter:card" content="summary_large_image"');
+    }
+  });
+
   it("no external script/style/font hosts in dist", () => {
     const external = /(?:https?:)?\/\/[a-z0-9.-]+\./i;
     for (const f of walk(out).filter((p) => /\.(html|css|js)$/.test(p))) {

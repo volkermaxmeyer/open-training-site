@@ -1,0 +1,36 @@
+<!doctype html>
+<!-- Source of public/og.png, the link preview image (design C, Volker 2026-12-12). Re-render after a name change:
+     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars --window-size=1200,630 \
+       --screenshot=public/og.png scripts/og/og.html -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "Crimson Text"; font-weight: 700; src: url(../../node_modules/@fontsource/crimson-text/files/crimson-text-latin-700-normal.woff2); }
+  @font-face { font-family: Poppins; font-weight: 600; src: url(../../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2); }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body { background: #cccffa; color: #2d241b; position: relative; }
+  .ball { position: absolute; left: 520px; top: 110px; width: 160px; height: 160px; }
+  h1 { position: absolute; top: 300px; left: 0; right: 0; margin: 0; text-align: center;
+       font: 700 104px/1 "Crimson Text", Georgia, serif; }
+  p { position: absolute; top: 438px; left: 0; right: 0; margin: 0; text-align: center;
+      font: 600 32px/1 Poppins, sans-serif; }
+  .stages { position: absolute; left: 0; right: 0; bottom: 0; height: 40px; display: flex; border-top: 4px solid #2d241b; }
+  .stages div { flex: 1; }
+  .stages div + div { border-left: 4px solid #2d241b; }
+</style>
+</head>
+<body>
+  <svg class="ball" viewBox="0 0 64 64" aria-hidden="true">
+    <circle cx="32" cy="32" r="28" fill="#c5e17a" stroke="#2d241b" stroke-width="4"/>
+    <g fill="#2d241b">
+      <circle cx="32" cy="16" r="3.2"/><circle cx="19" cy="24" r="3.2"/><circle cx="45" cy="24" r="3.2"/>
+      <circle cx="32" cy="32" r="3.2"/><circle cx="19" cy="40" r="3.2"/><circle cx="45" cy="40" r="3.2"/>
+      <circle cx="32" cy="48" r="3.2"/>
+    </g>
+  </svg>
+  <h1>Court Cards</h1>
+  <p>Pickleball sessions for advanced players · free, no login</p>
+  <div class="stages"><div style="background:#addbff"></div><div style="background:#d5cdff"></div><div style="background:#ffe08a"></div></div>
+</body>
+</html>
