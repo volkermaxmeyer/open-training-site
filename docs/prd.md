@@ -1,6 +1,6 @@
 # PRD — Pickleball Training System
 
-> Snapshot of 6 November 2026, copied from the private project and not updated here. The maintained version and the files it names (system facts, feedback loop, decision log and others) are private. Open Training, the part in this repository, is the live site described in the [README](../README.md).
+> Snapshot of 6 November 2026, copied from the private project and not updated here. The maintained version and the files it names (system facts, feedback loop, decision log and others) are private. It uses the names of that time: Open Training is now Court Cards, the part in this repository described in the [README](../README.md), the Court Card is now the Coach Card, and the Overview is Under the hood.
 
 ## Problem
 Each interface solves one problem. Each problem says how well it is evidenced.
