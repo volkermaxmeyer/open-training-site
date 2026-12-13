@@ -159,6 +159,9 @@ Deviations from Y2K, each for the 7:1 rule or a site constraint:
 - **Delight (2026-11-04):** one authored mark and one authored moment.
   - **The pickleball** (`Ball.astro`, the same drawing as `public/favicon.svg` and `apple-touch-icon.png`): a
     `--color-go` disc, 4 px ink outline, seven ink holes. It replaces the Astro default favicon.
+    The same drawing is the **profile picture** (Volker 2026-12-13): `scripts/profile/profile.png`, 2048×2048, the ball
+    at 70 % width on `--color-paper`, rendered from `scripts/profile/profile.html` (embeds `public/favicon.svg`;
+    re-render command in the file). Variants with more holes were rejected; keep the seven holes.
   - **The finish:** before the thumbs, the ball plus "That's 30 minutes. / Good rally, everyone." The ball
     drops in and bounces once as it scrolls into view. This is CSS only (scroll timeline), skipped for reduced motion, and
     static where unsupported. No other motion on the site.
