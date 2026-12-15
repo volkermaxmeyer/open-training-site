@@ -2,6 +2,7 @@
 
 One line per site version, newest first. The version goes up by 0.001 with every push to main (see README, "Version").
 
+- 1.076 · 2026-12-15 · Drill pages published or updated: 126.
 - 1.075 · 2026-12-13 · Profile picture: the site's ball on the page colour (scripts/profile), DESIGN.md names it; no change on the site
 - 1.074 · 2026-12-12 · README for recruiters: shorter, tech part in docs/how-it-works.md, three new screenshots incl. Drill Card, What I learned, 30 channels in Credits; PRD snapshot removed
 - 1.073 · 2026-12-12 · README: facts brought up to date (122 drills, 167 tests, go-on rule), content licence named, club details neutral; PRD snapshot names the old page names

@@ -1,0 +1,31 @@
+{
+  "id": "126",
+  "cardTitle": "Erne the Drop",
+  "shot": "Special shot",
+  "variant": "Erne",
+  "tested": false,
+  "inShort": "A drops from the back corner, and B times the jump: every drop that suits it becomes an Erne (a volley from outside the sideline, next to the post).",
+  "rules": [
+    "A stands in the back corner diagonally across from B. B stands at the kitchen line, one step from the sideline.",
+    "A hits calm drops. Most land along B's sideline just in front of the kitchen, some go to the middle or short.",
+    "B reads each drop as it leaves A's paddle. Along the sideline: hop across the corner of the kitchen without touching it, land outside the sideline and volley. Anything else: an ordinary volley or dink back.",
+    "This is about timing: leave early enough to be out there before the ball, not so early that A can see it coming.",
+    "After 10 Erne attempts, swap roles."
+  ],
+  "tooEasy": "A drops lower and faster, and mixes in more balls that are not for an Erne.",
+  "tooHard": "A sends every drop along the sideline, slow and high. Or B first shadows the jump 10 times without a ball.",
+  "goodLooksLike": "7 of 10 Erne attempts work: B lands outside the sideline before the ball arrives, and the volley goes in.",
+  "goals": [
+    "special-shots"
+  ],
+  "drill": {
+    "id": "126",
+    "title": "Erne off the Third-Shot Drop",
+    "players": "2",
+    "watchUrl": "https://www.youtube.com/watch?v=OMhjCbddsCE&t=405",
+    "watchLabel": "Nicholas Wade @6:45–9:01",
+    "videoId": "OMhjCbddsCE",
+    "start": 405,
+    "end": 541
+  }
+}
