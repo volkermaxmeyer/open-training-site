@@ -2,6 +2,7 @@
 
 One line per site version, newest first. The version goes up by 0.001 with every push to main (see README, "Version").
 
+- 1.077 · 2026-12-15 · Under the hood recounted: 123 drills, 103 cues, 41 plays (drill 126 Erne the Drop, new Erne cue and Return plan)
 - 1.076 · 2026-12-15 · Drill pages published or updated: 126.
 - 1.075 · 2026-12-13 · Profile picture: the site's ball on the page colour (scripts/profile), DESIGN.md names it; no change on the site
 - 1.074 · 2026-12-12 · README for recruiters: shorter, tech part in docs/how-it-works.md, three new screenshots incl. Drill Card, What I learned, 30 channels in Credits; PRD snapshot removed

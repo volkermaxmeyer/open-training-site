@@ -1,11 +1,11 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-15",
  "totals": {
-  "drills": 122,
+  "drills": 123,
   "tested": 11,
-  "tactical_cues": 102,
+  "tactical_cues": 103,
   "mental_cues": 22,
-  "plays": 40,
+  "plays": 41,
   "combos": 19,
   "games": 31,
   "web_sessions": 10,
@@ -500,9 +500,9 @@
   },
   {
    "name": "Erne",
-   "drills": 2,
+   "drills": 3,
    "cues": 2,
-   "plays": 1,
+   "plays": 2,
    "examples": [
     {
      "n": "68",
@@ -512,6 +512,11 @@
     {
      "n": "103",
      "title": "Erne Live-Point Game",
+     "tested": false
+    },
+    {
+     "n": "126",
+     "title": "Erne off the Third-Shot Drop",
      "tested": false
     }
    ],
@@ -1395,7 +1400,7 @@
     "name": "Return",
     "drills": 7,
     "tested": 1,
-    "plays": 6
+    "plays": 7
    },
    {
     "name": "Third ball",
@@ -1405,7 +1410,7 @@
    },
    {
     "name": "Fourth ball",
-    "drills": 5,
+    "drills": 6,
     "tested": 2,
     "plays": 0
    },
@@ -1541,17 +1546,22 @@
    },
    {
     "name": "Kitchen line",
-    "drills": 64,
+    "drills": 65,
     "tested": 5,
     "rows": [
      {
       "name": "Fourth shot",
-      "drills": 5,
+      "drills": 6,
       "detail": true,
       "parts": [
        {
         "name": "Volley",
         "drills": 5,
+        "kind": "shot"
+       },
+       {
+        "name": "Erne",
+        "drills": 1,
         "kind": "shot"
        }
       ]
