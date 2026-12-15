@@ -20,7 +20,6 @@ const sessionsOf = (ns: string[]) => sessionsOfDrills(bySession, ns);
 // The vault says "Specialty shots"; the goal from Goals home says "Special shots". Show the word on Goals home here too.
 const shotName = (n: string) => (n === "Specialty shots" ? "Special shots" : n);
 const num = (n: number, w: string) => `${n} ${w}${n === 1 ? "" : "s"}`;
-const asOf = new Date(D.as_of + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 const t = D.totals;
 const tiles = [
   ["t1", t.drills, "drills", "an exercise with rules", `${t.tested} tested on court`],
@@ -61,7 +60,7 @@ const startTag = (g: Game) => (/\bserve\b/.test(g.start) ? "serve" : /\b(feed|fe
   <div class="ov">
     <header class="head">
       <h1>Under the hood</h1>
-      <p class="intro">Everything the training system contains, as of <span data-as-of>{asOf}</span>.</p>
+      <p class="intro">Everything the training system contains.</p>
       <div class="tiles">
         {tiles.map(([c, n, l, d, x]) => (
           <div class={`tile ${c}`} data-tile={l}><b>{n}</b><span>{l}</span><small>{d}</small>{x && <small class="x">{x}</small>}</div>

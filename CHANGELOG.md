@@ -2,6 +2,7 @@
 
 One line per site version, newest first. The version goes up by 0.001 with every push to main (see README, "Version").
 
+- 1.078 · 2026-12-15 · Imprint shows the release date (Last updated on …); Under the hood no longer shows an as-of date — the imprint is the only place with a date
 - 1.077 · 2026-12-15 · Under the hood recounted: 123 drills, 103 cues, 41 plays (drill 126 Erne the Drop, new Erne cue and Return plan)
 - 1.076 · 2026-12-15 · Drill pages published or updated: 126.
 - 1.075 · 2026-12-13 · Profile picture: the site's ball on the page colour (scripts/profile), DESIGN.md names it; no change on the site

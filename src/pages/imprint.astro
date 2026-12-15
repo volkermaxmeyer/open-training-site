@@ -3,6 +3,13 @@ import Base from "../layouts/Base.astro";
 import { site } from "../site.config";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { version } from "../version.json";
+import changelog from "../../CHANGELOG.md?raw";
+
+// The only date the site shows (Volker 2026-12-15): the release date of this version, from its CHANGELOG line,
+// which version:bump and publish:site write together with the version.
+const released = changelog.match(new RegExp(`^- ${version.replace(".", "\\.")} · (\\d{4}-\\d{2}-\\d{2}) · `, "m"))?.[1];
+if (!released) throw new Error(`CHANGELOG.md has no line for version ${version}`);
+const lastUpdated = new Date(released + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 ---
 
 <Base title={`Imprint | ${site.name}`} noindex>
@@ -12,5 +19,5 @@ import { version } from "../version.json";
   <p class="mt-2">Contact: {site.contactEmail}</p>
   <p class="mt-4">A private, non-commercial project run by an individual.<br />Not an offer of BTV Olympia e.V.</p>
   <p class="mt-4">Information according to § 18 (1) MStV.</p>
-  <p data-version class="mt-8 border-t border-ink/30 pt-3 text-sm">Version {version}</p>
+  <p data-version class="mt-8 border-t border-ink/30 pt-3 text-sm">Version {version}<br /><span data-updated>Last updated on {lastUpdated}</span></p>
 </Base>

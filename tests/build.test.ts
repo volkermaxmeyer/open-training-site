@@ -317,8 +317,7 @@ describe("built site", () => {
     for (const [label, n] of [["drills", D.totals.drills], ["cues", D.totals.tactical_cues], ["plans", D.totals.plays], ["combos", D.totals.combos], ["games", D.totals.games]]) {
       expect(page).toMatch(new RegExp(`data-tile="${label}"[^>]*><b[^>]*>${n}</b>`));
     }
-    const asOf = new Date(D.as_of + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
-    expect(page).toMatch(new RegExp(`as of <span data-as-of[^>]*>${asOf}</span>`)); // the snapshot date is visible
+    expect(page).not.toMatch(/as of|data-as-of/); // the only date on the site is on the imprint (Volker 2026-12-15)
     expect(page.match(/data-game[ >]/g)).toHaveLength(D.games.length);
     expect(page.match(/<article class="combo/g)).toHaveLength(D.combos.length);
     for (const id of ["shots", "when", "combos", "games"]) expect(page).toMatch(new RegExp(`<section[^>]*id="${id}"`));
@@ -345,6 +344,7 @@ describe("built site", () => {
 
   it("imprint shows the site version", () => {
     expect(html("imprint/index.html")).toMatch(/data-version[^>]*>Version \d+\.\d{3}</);
+    expect(html("imprint/index.html")).toMatch(/data-updated[^>]*>Last updated on \d{1,2} [A-Z][a-z]{2,3} \d{4}</); // release date of this version
   });
 
   it("imprint has robots noindex", () => {
