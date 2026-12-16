@@ -1,9 +1,9 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "totals": {
-  "drills": 123,
+  "drills": 124,
   "tested": 11,
-  "tactical_cues": 103,
+  "tactical_cues": 104,
   "mental_cues": 22,
   "plays": 41,
   "combos": 19,
@@ -467,13 +467,18 @@
   },
   {
    "name": "Overhead",
-   "drills": 1,
-   "cues": 0,
+   "drills": 2,
+   "cues": 1,
    "plays": 0,
    "examples": [
     {
      "n": "64",
      "title": "Throwing → Overhead Connection",
+     "tested": false
+    },
+    {
+     "n": "127",
+     "title": "Hook Overhead from the Kitchen Line",
      "tested": false
     }
    ],
@@ -1422,7 +1427,7 @@
    },
    {
     "name": "At the kitchen",
-    "drills": 59,
+    "drills": 60,
     "tested": 3,
     "plays": 16
    }
@@ -1546,7 +1551,7 @@
    },
    {
     "name": "Kitchen line",
-    "drills": 65,
+    "drills": 66,
     "tested": 5,
     "rows": [
      {
@@ -1604,12 +1609,17 @@
      },
      {
       "name": "Lob & special",
-      "drills": 10,
+      "drills": 11,
       "detail": true,
       "parts": [
        {
         "name": "Lob",
         "drills": 3,
+        "kind": "shot"
+       },
+       {
+        "name": "Overhead",
+        "drills": 2,
         "kind": "shot"
        },
        {
@@ -1620,11 +1630,6 @@
        {
         "name": "Erne",
         "drills": 2,
-        "kind": "shot"
-       },
-       {
-        "name": "Overhead",
-        "drills": 1,
         "kind": "shot"
        },
        {

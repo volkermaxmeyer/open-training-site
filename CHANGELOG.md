@@ -2,6 +2,7 @@
 
 One line per site version, newest first. The version goes up by 0.001 with every push to main (see README, "Version").
 
+- 1.080 · 2026-12-16 · Under the hood recounted: 124 drills, 104 cues (drill 127 Hook the Lob, new overhead cue)
 - 1.079 · 2026-12-16 · Sessions published or updated: drives-that-hurt, move-as-one, soft-third, survive-the-speed-up, work-your-way-in. Drill pages published or updated: 00, 04, 07, 08, 107, 110, 111, 123, 126, 127, 13, 22, 36, 42, 51, 93.
 - 1.078 · 2026-12-15 · Imprint shows the release date (Last updated on …); Under the hood no longer shows an as-of date — the imprint is the only place with a date
 - 1.077 · 2026-12-15 · Under the hood recounted: 123 drills, 103 cues, 41 plays (drill 126 Erne the Drop, new Erne cue and Return plan)
