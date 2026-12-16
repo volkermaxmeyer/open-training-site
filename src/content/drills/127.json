@@ -1,0 +1,31 @@
+{
+  "id": "127",
+  "cardTitle": "Hook the Lob",
+  "shot": "Overhead",
+  "tested": false,
+  "inShort": "A lobs over B's head at the kitchen. B hooks it down: no jump, both feet out of the kitchen at contact.",
+  "rules": [
+    "A stands at the far baseline, B at the kitchen line.",
+    "A lobs just over B's head, not so deep that B has to run back.",
+    "Footwork for B: step in, step back, slide the front foot out of the kitchen as you hit.",
+    "The hook: arm straight, swing over the top, no jump. Aim for A's kitchen.",
+    "After each ball, B goes back to the kitchen line.",
+    "After 10 balls, swap roles."
+  ],
+  "tooEasy": "A lobs lower and faster. Then A mixes forehand and backhand side.",
+  "tooHard": "A lobs higher and slower. Or B first does the footwork 10 times without a ball.",
+  "goodLooksLike": "7 of 10 land in A's kitchen, and B's front foot is out of the kitchen when the ball is hit.",
+  "goals": [
+    "special-shots"
+  ],
+  "drill": {
+    "id": "127",
+    "title": "Hook Overhead from the Kitchen Line",
+    "players": "2",
+    "watchUrl": "https://www.youtube.com/watch?v=PIMxQnnav4w&t=284",
+    "watchLabel": "ThatPickleballGuy - Kyle Koszuta @4:44–7:29",
+    "videoId": "PIMxQnnav4w",
+    "start": 284,
+    "end": 449
+  }
+}

@@ -11,7 +11,7 @@
     "After each drop, B takes one step back, until B stands behind the baseline.",
     "A lets the balls land, collects them and rolls them back. Once B is behind the baseline, swap roles."
   ],
-  "tooEasy": "From the baseline, A hand-feeds the ball to B, then feeds with the paddle. Even harder: one marker instead of an area.",
+  "tooEasy": "B stays behind the baseline, and A feeds instead of B dropping the ball: first by hand, then with the paddle. Even harder: aim at one marker instead of the area.",
   "tooHard": "Stay at each distance for 3 drops. Aim high over the net first, then bring the height down.",
   "goodLooksLike": "The drops float over the net and land near the markers, and B finishes with the paddle high.",
   "goals": [
