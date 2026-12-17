@@ -1,0 +1,32 @@
+{
+  "id": "128",
+  "cardTitle": "Let It Pass the Post",
+  "shot": "Special shot",
+  "variant": "ATP",
+  "tested": false,
+  "inShort": "A throws balls close to the net and wide. B lets each one pass the post, then hits the ATP around it.",
+  "rules": [
+    "A and B stand diagonally at the kitchen line, cross-court. A holds a basket of balls.",
+    "A throws a ball underhand, close to the net and wide, so it bounces near the sideline and carries on off the court.",
+    "B moves out wide and waits until the ball is low and past the net post.",
+    "B hits the ATP around the post with a short swing forward.",
+    "After 10 balls, swap roles.",
+    "Play it on both sides, so B gets forehand and backhand."
+  ],
+  "tooEasy": "A dinks the wide ball with the paddle instead of throwing it, and varies how wide it goes. Even harder: B hits the backhand one-handed on the widest balls.",
+  "tooHard": "A throws wider and slower. B takes pace off and lets the ball drop lower.",
+  "goodLooksLike": "7 of 10 go low around the post and land in A's court, and B hits from outside the sideline.",
+  "goals": [
+    "special-shots"
+  ],
+  "drill": {
+    "id": "128",
+    "title": "ATP Hand-Feed Ladder",
+    "players": "2",
+    "watchUrl": "https://youtu.be/6uyI13JGmaY?t=97",
+    "watchLabel": "Nicholas Wade @1:37–2:10",
+    "videoId": "6uyI13JGmaY",
+    "start": 97,
+    "end": 130
+  }
+}
